@@ -1,22 +1,31 @@
 {
-  "last_updated": "2026-12-13T03:45:23.874344+00:00",
+  "last_updated": "2026-12-14T03:04:25.235325+00:00",
   "freshness_window_days": 5,
   "jobs": [
+    {
+      "title": "Electronics Debug Technician - Component Level Repair",
+      "company": "American Made Solutions LLC",
+      "location": "Norcross, Gwinnett County",
+      "posted": "2026-12-13T10:54:57Z",
+      "url": "https://www.adzuna.com/land/ad/6002675120?se=avLbDGv38RGpWPUvT7g7xg&utm_medium=api&utm_source=9f1063e3&v=1B1331DE93912455AD40DB3157454E2CCB93802E",
+      "description": "Job Description Job Description Electronics Debug Technician \u2013 Component Level Repair Location: Norcross, GA Pay: $23.00\u2013$27.00 per hour, based on experience Schedule: Monday\u2013Friday, 8:00 AM\u20134:30 PM Job Type: Full-Time | 1st Shift Position Overview We are seeking an experienced Electronics Debug Technician for a hands-on electronics troubleshooting and repair position in Norcross, GA. This position is focused on diagnosing and repairing electronic assemblies and printed circuit boards (PCBs) do\u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Business Analyst/Consultant IV",
+      "company": "Experis",
+      "location": "Madison, Dane County",
+      "posted": "2026-12-13T03:31:22Z",
+      "url": "https://www.adzuna.com/details/6002254703?utm_medium=api&utm_source=9f1063e3",
+      "description": "Our client, is seeking a Business Analyst/Consultant IV to join their team as an ADA Digital Accessibility Specialist. As a Business Analyst/Consultant IV, you will serve as the enterprise subject matter expert and technical lead for digital accessibility, helping ensure equitable access to DOJ programs, services, and activities. The ideal candidate will bring advanced accessibility expertise, a hands-on approach to auditing and remediation, and the ability to translate complex requirements int\u2026",
+      "source": "Adzuna (redirect link)"
+    },
     {
       "title": "Data Analyst (Power BI)",
       "company": "Workada",
       "location": "Fort Wayne, Allen County",
       "posted": "2026-12-12T12:17:45Z",
-      "url": "https://www.adzuna.com/land/ad/6001470806?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=CC1D0B887113CA210BAEFF64AC3365B9C5259CDA",
-      "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Data Analyst (Google Analytics)",
-      "company": "Workada",
-      "location": "Baltimore, Baltimore County",
-      "posted": "2026-12-12T12:07:32Z",
-      "url": "https://www.adzuna.com/land/ad/6001464574?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=C202AAEC3245035F612A5B8CCBD23549E2668626",
+      "url": "https://www.adzuna.com/land/ad/6001470806?se=AqKDDmv38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=CC1D0B887113CA210BAEFF64AC3365B9C5259CDA",
       "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -25,8 +34,17 @@
       "company": "Kelly Services",
       "location": "Happy Valley, Clackamas County",
       "posted": "2026-12-12T08:21:40Z",
-      "url": "https://www.adzuna.com/land/ad/6001251778?se=7MKQnKf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=3E567F8F749C31A5C1BB3F153924D664F1F1FB8E",
+      "url": "https://www.adzuna.com/land/ad/6001251778?se=ZNMMC2v38RGj6o5JssM-ew&utm_medium=api&utm_source=9f1063e3&v=3E567F8F749C31A5C1BB3F153924D664F1F1FB8E",
       "description": "Finding a job that fits your lifestyle isn't always easy. That's where Kelly comes in. We're seeking a QA Technician I to work at a premier client in Clackamas, OR 97015. Job Details: Job Duration: 4 Months Shift: 1st Shift 6 am to 2:30 pm. Sun, Mon, Tue, Wed & Saturday shifts Job Description: As a Quality Assurance Tech at our milk plant, you'll be responsible for ensuring the quality and safety of our products. Your duties will include conducting inspections of raw materials, monitoring produ\u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Desktop Support Technician",
+      "company": "Eliassen Group",
+      "location": "Santa Ana, Orange County",
+      "posted": "2026-12-12T07:44:19Z",
+      "url": "https://www.adzuna.com/land/ad/6001169032?se=tJraB2v38RGpWPUvT7g7xg&utm_medium=api&utm_source=9f1063e3&v=A3FE06085CA2E386E136417D744CD3FAE5249C49",
+      "description": "Description: On-site in Santa Ana, CA Our client seeks an entry-level Desktop Support Technician to provide deskside support for end users across multiple nearby buildings in Santa Ana, CA. The role focuses on Windows desktop installation, configuration, administration, and troubleshooting for hardware, software, and mobile devices. The position requires clear communication, customer service, reliable transportation, and experience with Windows 11 and OS refresh efforts. Some off-hours support \u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -34,7 +52,7 @@
       "company": "TEKsystems c/o Allegis Group",
       "location": "Powell, Knox County",
       "posted": "2026-12-11T21:45:46Z",
-      "url": "https://www.adzuna.com/land/ad/6000488102?se=fAcKlaf28RGSCe0hnxOY1A&utm_medium=api&utm_source=9f1063e3&v=2AE9A8C507D382CEF2AB2A10F4B6EEB2D89243F5",
+      "url": "https://www.adzuna.com/land/ad/6000488102?se=UtnoA2v38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=2AE9A8C507D382CEF2AB2A10F4B6EEB2D89243F5",
       "description": "Description Our client is looking to add a help desk technician to their team on a 6-month contract to hire basis. The system uses RFID technology to monitor inventory levels and track medical device/consumable usage for healthcare providers and integrates the data into providers' existing IT systems. The team gets about 400-500 tickets/month and uses a Salesforce ticketing system. Techs should have a solid understanding of IT basics/fundamentals. Big on career advancement and growth opportunit\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -43,7 +61,7 @@
       "company": "Chenega MIOS",
       "location": "Lorton, Fairfax County",
       "posted": "2026-12-11T21:42:33Z",
-      "url": "https://www.adzuna.com/land/ad/6000487447?se=fAcKlaf28RGSCe0hnxOY1A&utm_medium=api&utm_source=9f1063e3&v=DFE3E4B7E9DDCB84ACEE47705A32B81857525414",
+      "url": "https://www.adzuna.com/land/ad/6000487447?se=UtnoA2v38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=DFE3E4B7E9DDCB84ACEE47705A32B81857525414",
       "description": "Req ID: 47783 Summary Help Desk Technician (Tier 1) Remote Are you ready to enhance your skills and build your career in a rapidly evolving business climate? Are you looking for a career where professional development is embedded in your employers core culture? If so, Chenega Military, Intelligence & Operations Support (MIOS) could be the place for you! Join our team of professionals who support large-scale government operations by leveraging cutting-edge technology and take your career to the \u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -52,7 +70,7 @@
       "company": "Chenega MIOS",
       "location": "Lorton, Fairfax County",
       "posted": "2026-12-11T21:42:33Z",
-      "url": "https://www.adzuna.com/land/ad/6000487452?se=fAcKlaf28RGSCe0hnxOY1A&utm_medium=api&utm_source=9f1063e3&v=EE2A7E113BAF8DBAE29E3BCFC5A5F01D79AB910D",
+      "url": "https://www.adzuna.com/land/ad/6000487452?se=UtnoA2v38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=EE2A7E113BAF8DBAE29E3BCFC5A5F01D79AB910D",
       "description": "Req ID: 47785 Summary Help Desk Technician (Tier 2) Remote Are you ready to enhance your skills and build your career in a rapidly evolving business climate? Are you looking for a career where professional development is embedded in your employers core culture? If so, Chenega Military, Intelligence & Operations Support (MIOS) could be the place for you! Join our team of professionals who support large-scale government operations by leveraging cutting-edge technology and take your career to the \u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -61,7 +79,7 @@
       "company": "TEKsystems c/o Allegis Group",
       "location": "Glendale, Denver",
       "posted": "2026-12-11T21:42:29Z",
-      "url": "https://www.adzuna.com/land/ad/6000487409?se=fAcKlaf28RGSCe0hnxOY1A&utm_medium=api&utm_source=9f1063e3&v=41C2A1532AA309165E920CBA616D0442EAC605FA",
+      "url": "https://www.adzuna.com/land/ad/6000487409?se=UtnoA2v38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=41C2A1532AA309165E920CBA616D0442EAC605FA",
       "description": "Job Overview We are seeking an experienced, customer-focused Help Desk Technician to support the State of Colorado's public assistance programs. This opportunity is ideal for individuals with a strong background in call center customer service, technical troubleshooting, and helping customers navigate online platforms and applications. In this role, you will provide inbound technical support to individuals accessing their Colorado PEAK accounts, assisting with account access, password resets, a\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -70,7 +88,7 @@
       "company": "STS Technical Services",
       "location": "West Milwaukee, Milwaukee County",
       "posted": "2026-12-11T15:14:46Z",
-      "url": "https://www.adzuna.com/land/ad/6000115392?se=tmWYm6f28RGj6o5JssM-ew&utm_medium=api&utm_source=9f1063e3&v=EB6BE06D85596C33F14FF66571511C4916A50D42",
+      "url": "https://www.adzuna.com/land/ad/6000115392?se=bKFqCWv38RGj6o5JssM-ew&utm_medium=api&utm_source=9f1063e3&v=EB6BE06D85596C33F14FF66571511C4916A50D42",
       "description": "STS Technical Services is hiring an IT Support Specialist in Milwaukee, Wisconsin. This role provides Level 1 and Level 2 technical support across office and manufacturing operations. The ideal candidate is comfortable troubleshooting end-user issues, supporting Windows and Microsoft 365 environments, managing basic Active Directory tasks and working directly with employees across a fast-paced production environment. Bilingual English and Spanish communication skills are required. Position Over\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -79,8 +97,17 @@
       "company": "Elite Workforce Inc",
       "location": "Raleigh, Wake County",
       "posted": "2026-12-11T11:49:12Z",
-      "url": "https://www.adzuna.com/land/ad/5999914248?se=lHRxmaf28RGSCe0hnxOY1A&utm_medium=api&utm_source=9f1063e3&v=B3CAA1C56BA81A9504EF854C14775D60F820834C",
+      "url": "https://www.adzuna.com/land/ad/5999914248?se=tJraB2v38RGpWPUvT7g7xg&utm_medium=api&utm_source=9f1063e3&v=B3CAA1C56BA81A9504EF854C14775D60F820834C",
       "description": "Position: Desktop Support Technician Location: Raleigh, NC Client: State of North Carolina Duration: 12 Months Job Description: Seeking a customer-focused Desktop Support Technician to provide Tier 1/Tier 2 support to end users in a hybrid work environment. This role combines onsite and remote troubleshooting with hardware deployment, software support, and ticket management. Support Windows laptops, desktops, monitors, printers, and mobile devices. Image, configure, deploy, and track IT hardwar\u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Data Analyst (Google Analytics)",
+      "company": "Workada",
+      "location": "Asheville, Buncombe County",
+      "posted": "2026-12-11T10:15:02Z",
+      "url": "https://www.adzuna.com/land/ad/5999848048?se=AqKDDmv38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=F4CE193F21511E38723FC9B8B7BCAA7BB4B30E8D",
+      "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -97,7 +124,16 @@
       "company": "Workada",
       "location": "Austin, Travis County",
       "posted": "2026-12-11T05:59:36Z",
-      "url": "https://www.adzuna.com/land/ad/5999419146?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=EE3791BDA2A3793F090570FD442FE388E32A08B3",
+      "url": "https://www.adzuna.com/land/ad/5999419146?se=AqKDDmv38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=EE3791BDA2A3793F090570FD442FE388E32A08B3",
+      "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Data Analyst (Google Analytics)",
+      "company": "Workada",
+      "location": "Boston, Suffolk County",
+      "posted": "2026-12-11T05:57:53Z",
+      "url": "https://www.adzuna.com/land/ad/5999416965?se=AqKDDmv38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=07017881AEB0612BDA446F4B038C1AB23C84B916",
       "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -106,7 +142,7 @@
       "company": "Decisionpoint Corporation",
       "location": "US",
       "posted": "2026-12-11T03:38:36Z",
-      "url": "https://www.adzuna.com/land/ad/5999278729?se=CE-un6f28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=07B19B6CEB3FFB9BA33778BE80DE455C6C4D664F",
+      "url": "https://www.adzuna.com/land/ad/5999278729?se=XIo6EGv38RGpWPUvT7g7xg&utm_medium=api&utm_source=9f1063e3&v=07B19B6CEB3FFB9BA33778BE80DE455C6C4D664F",
       "description": "Overview DecisionPoint seeks Business Analysts to support requirements documentation, sprint artifacts, user-facing materials, and release documentation for a large federal and DoD-aligned IT mission environment. These roles gather and refine requirements, document user stories, support Agile ceremonies, and produce user guides, API documentation, and release notes that enable clear understanding and successful adoption of system enhancements. Business Analysts collaborate closely with product \u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -115,8 +151,17 @@
       "company": "Bowhead",
       "location": "Dahlgren, King George County",
       "posted": "2026-12-11T03:19:53Z",
-      "url": "https://www.adzuna.com/land/ad/5999249862?se=uHIQl6f28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=CE04D1A933851E7A6719ED99F43DA4D3B9AD6341",
+      "url": "https://www.adzuna.com/details/5999249862?utm_medium=api&utm_source=9f1063e3",
       "description": "Overview Customer Technical Support Specialist (RTDE) Bowhead seeks a Customer Technical Support Specialist to provide customer support and technical assistance to users supporting a Research, Development, Test and Evaluation Program at the Naval Surface Warfare Center Dahlgren Division (NSWCDD) in Dahlgren, VA. Responsibilities The Customer Technical Support Specialist will be responsible for: Assist users with account creation requests in AD, password resets, and token/PKI credential troubles\u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Data Analyst (Google Analytics)",
+      "company": "Workada",
+      "location": "US",
+      "posted": "2026-12-11T00:14:16Z",
+      "url": "https://www.adzuna.com/land/ad/5999019537?se=AqKDDmv38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=7075304D8B93CB08CDFAE8CE959A5D8E8A59352C",
+      "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -124,35 +169,8 @@
       "company": "GovCIO",
       "location": "US",
       "posted": "2026-12-10T21:37:46Z",
-      "url": "https://www.adzuna.com/land/ad/5998828205?se=fAcKlaf28RGSCe0hnxOY1A&utm_medium=api&utm_source=9f1063e3&v=3C3CBFB85653C4FD955CE8F7BC2718B5F1C498AB",
+      "url": "https://www.adzuna.com/land/ad/5998828205?se=UtnoA2v38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=3C3CBFB85653C4FD955CE8F7BC2718B5F1C498AB",
       "description": "GovCIO is seeking a Help Desk Technician II to support secure, mission-critical communications and information technology operations. The position focuses on end-user technology support and service restoration. The selected candidate will work with multidisciplinary teams to maintain reliable services, resolve technical issues, and document results. Work may require on-site support, travel, or overseas assignment based on the position. This is an onsite position located in UAE. Responsibilities\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Data Analyst (Power BI)",
-      "company": "Workada",
-      "location": "Wichita, Sedgwick County",
-      "posted": "2026-12-10T18:44:36Z",
-      "url": "https://www.adzuna.com/land/ad/5998664751?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=0EB3E6F9ABF6DCD268670100DBD936A49E05FC43",
-      "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Data Analyst (Tableau)",
-      "company": "Workada",
-      "location": "Fort Myers, Lee County",
-      "posted": "2026-12-10T18:43:15Z",
-      "url": "https://www.adzuna.com/land/ad/5998664078?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=BE4443BBC7286F3AA0128FADF43728BEC79A7229",
-      "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Data Analyst (Google Analytics)",
-      "company": "Workada",
-      "location": "Denver, Colorado",
-      "posted": "2026-12-10T18:42:29Z",
-      "url": "https://www.adzuna.com/land/ad/5998663834?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=B0446435FAF8B177E7DE606C2E608B183ACCB716",
-      "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -160,7 +178,7 @@
       "company": "Workada",
       "location": "Wichita, Sedgwick County",
       "posted": "2026-12-10T18:36:52Z",
-      "url": "https://www.adzuna.com/land/ad/5998660207?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=5D0F84AFAC38C7A55F3F9BC97F616952DF8F8F03",
+      "url": "https://www.adzuna.com/land/ad/5998660207?se=AqKDDmv38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=5D0F84AFAC38C7A55F3F9BC97F616952DF8F8F03",
       "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -169,25 +187,16 @@
       "company": "Workada",
       "location": "Savannah, Chatham County",
       "posted": "2026-12-10T18:34:54Z",
-      "url": "https://www.adzuna.com/land/ad/5998658442?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=5DA5008E4B19B78BC5615CE2C1964FA109ACE686",
+      "url": "https://www.adzuna.com/land/ad/5998658442?se=AqKDDmv38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=5DA5008E4B19B78BC5615CE2C1964FA109ACE686",
       "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
-      "title": "Data Analyst (Tableau)",
+      "title": "Data Analyst (Google Analytics)",
       "company": "Workada",
-      "location": "Portland, Cumberland County",
-      "posted": "2026-12-10T18:33:30Z",
-      "url": "https://www.adzuna.com/land/ad/5998657486?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=CBA69D86C9F576E4A18818ED279C1494199835F3",
-      "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Data Analyst (Tableau)",
-      "company": "Workada",
-      "location": "Wilmington, New Hanover County",
-      "posted": "2026-12-10T18:25:11Z",
-      "url": "https://www.adzuna.com/land/ad/5998651334?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=A016A966AF3ADA397008D82E4C6A2F0C923F22D2",
+      "location": "Manchester, Hillsborough County",
+      "posted": "2026-12-10T18:30:36Z",
+      "url": "https://www.adzuna.com/land/ad/5998654795?se=AqKDDmv38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=F5483620FA51ECB3260D96365EC4B5AECE13428D",
       "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -196,25 +205,7 @@
       "company": "Workada",
       "location": "Aurora, Arapahoe County",
       "posted": "2026-12-10T18:19:55Z",
-      "url": "https://www.adzuna.com/land/ad/5998645868?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=ED38F544481AF6816A8EB0342A6329E1F419F5F7",
-      "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Data Analyst (Tableau)",
-      "company": "Workada",
-      "location": "Savannah, Chatham County",
-      "posted": "2026-12-10T18:10:53Z",
-      "url": "https://www.adzuna.com/land/ad/5998638417?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=2AE2203B73D511C5736EDADDF1D3C5C251CAF1D3",
-      "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Data Analyst (Google Analytics)",
-      "company": "Workada",
-      "location": "Toledo, Lucas County",
-      "posted": "2026-12-10T18:07:01Z",
-      "url": "https://www.adzuna.com/land/ad/5998633338?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=3D8023AD5D6E4DD066A9EA6923A6B8EBC9DF4C95",
+      "url": "https://www.adzuna.com/land/ad/5998645868?se=AqKDDmv38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=ED38F544481AF6816A8EB0342A6329E1F419F5F7",
       "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -223,7 +214,16 @@
       "company": "Workada",
       "location": "US",
       "posted": "2026-12-10T18:03:26Z",
-      "url": "https://www.adzuna.com/land/ad/5998626736?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=A16039F15C6EFD78D093FA3B32D1651B5EE8696A",
+      "url": "https://www.adzuna.com/land/ad/5998626736?se=AqKDDmv38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=A16039F15C6EFD78D093FA3B32D1651B5EE8696A",
+      "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Data Analyst (Power BI)",
+      "company": "Workada",
+      "location": "Baltimore, Baltimore County",
+      "posted": "2026-12-10T18:02:12Z",
+      "url": "https://www.adzuna.com/land/ad/5998623305?se=AqKDDmv38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=4FDA00417029D558EB9C704F315B3C2F5E94C356",
       "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -232,7 +232,7 @@
       "company": "Workada",
       "location": "US",
       "posted": "2026-12-10T18:00:52Z",
-      "url": "https://www.adzuna.com/land/ad/5998616183?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=CB2315CF5676E7E31838871249D7B6347CEBEB21",
+      "url": "https://www.adzuna.com/land/ad/5998616183?se=AqKDDmv38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=CB2315CF5676E7E31838871249D7B6347CEBEB21",
       "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -241,16 +241,7 @@
       "company": "Workada",
       "location": "Aurora, Arapahoe County",
       "posted": "2026-12-10T18:00:30Z",
-      "url": "https://www.adzuna.com/land/ad/5998613761?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=4869D559A11F250A4D9C6CCD38C72760DF080701",
-      "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Workada",
-      "location": "Arlington, Arlington County",
-      "posted": "2026-12-10T17:58:27Z",
-      "url": "https://www.adzuna.com/land/ad/5998605561?se=TkClnqf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=79918E5B816FBE479D69C6F9E20FF02F74F27F11",
+      "url": "https://www.adzuna.com/land/ad/5998613761?se=AqKDDmv38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=4869D559A11F250A4D9C6CCD38C72760DF080701",
       "description": "Job Description Remote | Contract | Data & Analytics \\n Get paid to record about an hour of the real work you already do in Tableau, Power BI, or Google Analytics. \\n We're looking for experienced BI developers, data analysts, and marketing analysts to record themselves doing genuine, professional work in Tableau, Power BI, or Google Analytics. Each submission is roughly an hour-long screen recording of a realistic task, plus the file you produced along the way. Your recordings help teach AI sy\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -259,7 +250,7 @@
       "company": "Javen Technologies, Inc",
       "location": "Foster City, San Mateo County",
       "posted": "2026-12-10T17:37:08Z",
-      "url": "https://www.adzuna.com/land/ad/5998542758?se=uHIQl6f28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=389AB0A0F2C2B68192E1E86319D83B75359FED27",
+      "url": "https://www.adzuna.com/land/ad/5998542758?se=6mpEBmv38RGtX7yeciEipw&utm_medium=api&utm_source=9f1063e3&v=389AB0A0F2C2B68192E1E86319D83B75359FED27",
       "description": "If you are interested in below direct client position, please send your resume. Job Title: Technical Support Specialist / Junior VDI Engineer Location: Foster City, CA Duration: Long term In-Person Interview Preferred Skills Qualifications & Requirements: 2 years of hands-on experience supporting production VMware Horizon deployments. In-depth understanding of VMware virtualization platforms, including hands-on familiarity or conceptual knowledge of vSphere, vCenter, and Aria Automation. Proven\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -268,17 +259,8 @@
       "company": "Kforce Technology Staffing",
       "location": "Creve Coeur, Saint Louis County",
       "posted": "2026-12-10T13:38:12Z",
-      "url": "https://www.adzuna.com/land/ad/5998245146?se=CE-un6f28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=3DCF5F2623EF2FFE82F02439FA51FF6136F5AD4D",
+      "url": "https://www.adzuna.com/land/ad/5998245146?se=XIo6EGv38RGpWPUvT7g7xg&utm_medium=api&utm_source=9f1063e3&v=3DCF5F2623EF2FFE82F02439FA51FF6136F5AD4D",
       "description": "RESPONSIBILITIES: Kforce has a client that is seeking a Business Analyst in Saint Louis, MO. Summary: Our client is moving legacy employee health data to Databricks, integrating EHR and HR/MDM data, and rebuilding reporting in Power BI. This combined BA and QA role links business stakeholders and the technical team. You will work directly with data and own hands-on test design and execution under the QA Lead. Key Responsibilities: * Business Analyst will lead requirements workshops; document bu\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Manufacturing QA Technician I_USA",
-      "company": "ManpowerGroup",
-      "location": "Happy Valley, Clackamas County",
-      "posted": "2026-12-10T08:21:25Z",
-      "url": "https://www.adzuna.com/land/ad/5997890694?se=7MKQnKf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=CCAF41C66C3BDCECA4E8EAC4BE369D0C8BD5AC02",
-      "description": "Our client, [Industry Descriptor] is seeking a [Job Title] to join their team. As a [Job Title], you will be part of the [Department Name] supporting [Team Name(s)]. The ideal candidate will have [Soft Skill 1], [Soft Skill 2] and [Soft Skill 3] which will align successfully in the organization. Job Title: Manufacturing QA Technician 1 Location: Clackamas Oregon Pay Range: 26.00 to 27.00 QA Technician I Location: 16800 SE Evelyn St, STE 150, Clackamas, OR 97015 Payrate for this role is $26.00 -\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -286,17 +268,8 @@
       "company": "Actalent",
       "location": "Saint Paul, Ramsey County",
       "posted": "2026-12-10T08:17:00Z",
-      "url": "https://www.adzuna.com/land/ad/5997862990?se=7MKQnKf28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=3DD837E3C2FB4417C37AA4C98FA6A7979033299C",
+      "url": "https://www.adzuna.com/land/ad/5997862990?se=ZNMMC2v38RGj6o5JssM-ew&utm_medium=api&utm_source=9f1063e3&v=3DD837E3C2FB4417C37AA4C98FA6A7979033299C",
       "description": "Job Title: QA TechnicianJob Description As a QA Technician, you will play a crucial role in ensuring the quality and safety of our baked goods. You will be responsible for testing and inspecting various products, maintaining accurate records, and supporting our sales department with retail-ready samples. Responsibilities  Collect samples from Frozen, Dry Mix, and Wet Mix products.  Ensure sample composition matches production records and retrieve any missing records.  Weigh, measure, thaw, proo\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Business Analyst",
-      "company": "M9 Solutions",
-      "location": "Mount Rainier, Prince George's County",
-      "posted": "2026-12-10T03:39:02Z",
-      "url": "https://www.adzuna.com/land/ad/5997224702?se=CE-un6f28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=47C8E9C070D487CE9E0FAABE99D1B9CCE94D4D4D",
-      "description": "M9 Solutions is dedicated to providing IT services and solutions to the Federal Government by mobilizing the right people, skills, clearance levels, and technologies to help organizations that desire improved performance and modern, sustainable change. M9 has provided quality IT services and support to more than 30 Federal Agencies and multiple commercial customers nationwide. Our capabilities include IT Talent Solutions, Data Delivery & Analytics, Cyber Security, Cloud Migration, Applications \u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -304,7 +277,7 @@
       "company": "ElevaIT Solutions",
       "location": "Charlotte, Mecklenburg County",
       "posted": "2026-12-10T03:39:01Z",
-      "url": "https://www.adzuna.com/land/ad/5997224694?se=tmWYm6f28RGj6o5JssM-ew&utm_medium=api&utm_source=9f1063e3&v=AEFF118648D17733DE81EF26D23021903079F165",
+      "url": "https://www.adzuna.com/land/ad/5997224694?se=bKFqCWv38RGj6o5JssM-ew&utm_medium=api&utm_source=9f1063e3&v=AEFF118648D17733DE81EF26D23021903079F165",
       "description": "Job Title: IT Support Specialist Industry: Manufacturing Location: Charlotte, NC About the Company A Fortune 500 manufacturer and global leader in glass, ceramics, and optical technology, this company develops materials that make modern innovation possible. Its products support everything from the fiber-optic networks powering AI data centers to consumer electronics, vehicles, and life sciences. By combining deep scientific expertise with precision engineering and large-scale manufacturing, it \u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -313,8 +286,17 @@
       "company": "AppleOne",
       "location": "Guaynabo, Puerto Rico",
       "posted": "2026-12-10T00:07:51Z",
-      "url": "https://www.adzuna.com/land/ad/5996987351?se=CE-un6f28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=B70B02966AFDE90A0A80F651CA23C7FB7351D1B9",
+      "url": "https://www.adzuna.com/land/ad/5996987351?se=XIo6EGv38RGpWPUvT7g7xg&utm_medium=api&utm_source=9f1063e3&v=B70B02966AFDE90A0A80F651CA23C7FB7351D1B9",
       "description": "Job Description Job Description Job Summary \\n We are seeking a Business Analyst for a direct hire opportunity in Guaynabo, PR within the healthcare services and pharmaceutical industry. This Business Data Analyst role will support data analytics, reporting, business intelligence, and strategic planning initiatives that help leaders make informed decisions and improve operational performance. \\n Key Responsibilities \\n - Develop, analyze, and execute reports using business intelligence tools, e\u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Desktop Support Technician",
+      "company": "TEKsystems c/o Allegis Group",
+      "location": "Hillsboro, Washington County",
+      "posted": "2026-12-09T21:38:08Z",
+      "url": "https://www.adzuna.com/land/ad/5996789151?se=tJraB2v38RGpWPUvT7g7xg&utm_medium=api&utm_source=9f1063e3&v=651583CF7BFB964BE7DE795C3A21C69711C5B926",
+      "description": "A local financial institution in Hillsboro, OR is hiring a Desktop Support Technician for a great opportunity! Job Duties: Resolve Tier 1 and Tier 2 technical issues through the IT ticketing system and escalate issues when appropriate. Install, configure, image, deploy, maintain, and troubleshoot desktop computers, laptops, mobile devices, printers, and peripheral equipment. Travel to branch and corporate locations to perform technology installations, upgrades, repairs, refreshes, troubleshooti\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -322,7 +304,7 @@
       "company": "TEKsystems c/o Allegis Group",
       "location": "Grand Central, Manhattan",
       "posted": "2026-12-09T21:34:38Z",
-      "url": "https://www.adzuna.com/land/ad/5996788128?se=tmWYm6f28RGj6o5JssM-ew&utm_medium=api&utm_source=9f1063e3&v=0AD838D1844883D5FDD2B7ECA627332F0ABF9B0C",
+      "url": "https://www.adzuna.com/land/ad/5996788128?se=bKFqCWv38RGj6o5JssM-ew&utm_medium=api&utm_source=9f1063e3&v=0AD838D1844883D5FDD2B7ECA627332F0ABF9B0C",
       "description": "JOB DESCRIPTION Onsite IT Support Specialist (Contractor) Position Summary We are seeking an Onsite IT Support Specialist to support day-to-day enterprise IT operations at a corporate headquarters in New York. This individual will provide hands-on technical support, manage endpoint hardware, and partner with internal IT teams to deliver a reliable and positive employee technology experience. The ideal candidate is proactive, technically proficient, organized, and comfortable working independent\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -340,7 +322,7 @@
       "company": "Wellington Management Company, LLP",
       "location": "South Boston, Suffolk County",
       "posted": "2026-12-09T08:46:25Z",
-      "url": "https://www.adzuna.com/land/ad/5996086584?se=CE-un6f28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=CB7412977552BA52D9E083792BD10272534534C6",
+      "url": "https://www.adzuna.com/land/ad/5996086584?se=XIo6EGv38RGpWPUvT7g7xg&utm_medium=api&utm_source=9f1063e3&v=CB7412977552BA52D9E083792BD10272534534C6",
       "description": "About Us Wellington Management offers comprehensive investment management capabilities that span nearly all segments of the global capital markets. Our investment solutions, tailored to the unique return and risk objectives of institutional clients in more than 60 countries, draw on a robust body of proprietary research and a collaborative culture that encourages independent thought and healthy debate. As a private partnership, we believe our ownership structure fosters a long-term view that al\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -351,69 +333,6 @@
       "posted": "2026-12-09T07:56:01Z",
       "url": "https://www.adzuna.com/details/5995986194?utm_medium=api&utm_source=9f1063e3",
       "description": "Description: About our company: Bakerly, a happy family-owned company, is proud to be home to one of the fastest-growing brands in the U.S. food industry! Our mission is to craft high-quality bakery products like those enjoyed by millions of families in France. Our reason for being is simple: To inspire moments of joy and connection through our love of authentic French baking, one batch at a time. At Bakerly, our teams are guided by core values that define who we are and how we work: Honesty in\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Technical Support Specialist",
-      "company": "Horizontal Talent",
-      "location": "Grand Central, Manhattan",
-      "posted": "2026-12-08T21:34:50Z",
-      "url": "https://www.adzuna.com/land/ad/5995319645?se=uHIQl6f28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=D7660EE40B9F4F93354FF680F6C981C90EC521FA",
-      "description": "We are looking for an IT Support Specialist to join a technology systems and operations team supporting the on-site employee experience at a busy New York office. This role blends hands-on desktop support, service operations, and cross-functional collaboration to help keep technology running smoothly across facilities and devices. Responsibilities Provide on-site technology support and help deliver a smooth end-user experience across assigned office locations. Troubleshoot, resolve, and escalat\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Business Analyst",
-      "company": "Horizontal Talent",
-      "location": "Lauderdale, Ramsey County",
-      "posted": "2026-12-08T21:30:38Z",
-      "url": "https://www.adzuna.com/land/ad/5995318239?se=CE-un6f28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=9C2D1D377D303E421B1F05B83371267026ACC252",
-      "description": "Join a high-visibility Business Analyst role supporting a major operations modernization initiative within a highly regulated environment. This position offers the opportunity to shape requirements from the ground up, partner closely with cross-functional stakeholders and vendors, and help drive delivery through a structured, end-to-end project lifecycle. Responsibilities Facilitate requirements workshops, stakeholder interviews, and discovery sessions with business, plant, QA, and vendor partn\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "04 - Debug Technician 2",
-      "company": "Celestica International LP",
-      "location": "Richardson, Dallas",
-      "posted": "2026-12-08T21:30:37Z",
-      "url": "https://www.adzuna.com/land/ad/5995318220?se=kiOnnaf28RGSCe0hnxOY1A&utm_medium=api&utm_source=9f1063e3&v=A058C5261D1466470D928874675F356E40F00F62",
-      "description": "Req ID: 143021 Region: Americas Country: USA State/Province: Texas City: Richardson Summary Debug Technician 2 is expected to be able to evaluate electronic components (specifically PCBAs in this specific role) and disposition them accordingly. This job requires understanding of using visual tools like hand tools, microspas, as well as powered equipment like x-rays and functional testers. Detailed Description Performs tasks such as, but not limited to, the following: Analyze rejected electronic\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "QA Technician",
-      "company": "Actalent",
-      "location": "Saint Paul, Ramsey County",
-      "posted": "2026-12-08T19:08:10Z",
-      "url": "https://www.adzuna.com/details/5995061884?utm_medium=api&utm_source=9f1063e3",
-      "description": "Job Title: QA Technician Job Description As a QA Technician, you will play a crucial role in ensuring the quality and safety of our baked goods. You will be responsible for testing and inspecting various products, maintaining accurate records, and supporting our sales department with retail-ready samples. Responsibilities Collect samples from Frozen, Dry Mix, and Wet Mix products. Ensure sample composition matches production records and retrieve any missing records. Weigh, measure, thaw, proof,\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "IT Support Specialist",
-      "company": "CFS",
-      "location": "Fruitport, Muskegon County",
-      "posted": "2026-12-08T13:32:50Z",
-      "url": "https://www.adzuna.com/land/ad/5994891178?se=tmWYm6f28RGj6o5JssM-ew&utm_medium=api&utm_source=9f1063e3&v=06458D4AE57B6B935F34BC65E4E2202B685A9551",
-      "description": "Position: IT Support Specialist Hourly Rate: $20-$25/Hr Location: Muskegon, MI | Onsite Overview of the IT Support Specialist Position: The IT Support Specialist serves as the first point of contact for end users experiencing technical issues. This role is responsible for providing exceptional customer service while troubleshooting hardware, software, network, and system-related problems. The ideal candidate is a proactive problem solver who enjoys helping others and thrives in a fast-paced tec\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Technical Support Specialist",
-      "company": "AMroute LLC",
-      "location": "Princeton Junction, Mercer County",
-      "posted": "2026-12-08T13:29:01Z",
-      "url": "https://www.adzuna.com/land/ad/5994889400?se=uHIQl6f28RGuFv9zxn2r0A&utm_medium=api&utm_source=9f1063e3&v=2EA4DFE951E5DAB1CCF45A5C4A84C9517C533782",
-      "description": "Job Title: Technical Support Specialist Location: Princeton, NJ (5 Days Onsite) Job Type: Full Time Key Responsibilities Provide L2 level end-user support (desktop/laptop). Perform system imaging, OS deployment, and software installation/configuration. Install, configure, and troubleshoot hardware components including desktops, monitors, printers, scanners, and peripherals. Provide technical support through calls, tickets, and in-person interactions. Manage user onboarding and offboarding activ\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "IT Support Specialist",
-      "company": "Phoenix Home Care",
-      "location": "Springfield, Greene County",
-      "posted": "2026-12-08T13:28:53Z",
-      "url": "https://www.adzuna.com/land/ad/5994889315?se=tmWYm6f28RGj6o5JssM-ew&utm_medium=api&utm_source=9f1063e3&v=2C14425DAD75A785663B37D21B06C1D5DDDD04F2",
-      "description": "Position Overview We are seeking a highly motivated IT Support Specialist to join our growing dynamic and fast-paced IT team. In this M-F/8-5 hands-on role, you will work at our beautiful Springfield, MO center of operation headquarters providing technology support and customer service to a multi-company/multi-state enterprise to ensure the highest level of service delivery. In this position you use state-of-the art IT management and connectivity toolsets to support our back-office and remote s\u2026",
       "source": "Adzuna (redirect link)"
     }
   ]
