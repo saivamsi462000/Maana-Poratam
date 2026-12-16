@@ -1,275 +1,41 @@
 {
-  "last_updated": "2026-12-16T05:29:59.400213+00:00",
+  "last_updated": "2026-12-16T20:41:30.597538+00:00",
   "freshness_window_days": 5,
   "jobs": [
     {
-      "title": "Cybersecurity Business Analyst",
-      "company": "Collabera",
-      "location": "K-Town, Chicago",
-      "posted": "2026-12-15T20:09:35Z",
-      "url": "https://www.adzuna.com/details/6005604591?utm_medium=api&utm_source=9f1063e3",
-      "description": "Job Title: Cybersecurity Business Analyst Location: Chicago, IL & Denver, CO Work Arrangement: Onsite Client Industry: Banking Client Duration: 12 months contract to hire Schedule: Monday to Friday, 8 AM \u2013 5 PM About the Opportunity Strong Technical BAs with experience working in Cybersecurity, Network Security, or Endpoint Security environments. Ability to listen to technical engineers, ask the right questions, and translate conversations into clear documentation. Strong requirements gathering\u2026",
+      "title": "Senior Data Analyst",
+      "company": "Vanguard",
+      "location": "Malvern, Chester County",
+      "posted": "2026-12-16T13:13:30Z",
+      "url": "https://www.adzuna.com/land/ad/6007044454?se=LIcDEZH58RG8CKkJbp3zTg&utm_medium=api&utm_source=9f1063e3&v=312527EB6DC1982F578192390E2EDE93E36FA888",
+      "description": "Job Description \\n As a member of the Provider Performance & Fee Analytics (PPFA) team within the Bank Strategy and Relations Group (BSRG), you will lead analytical initiatives that provide meaningful insight into business performance and support informed decision-making across Finance. The role combines sophisticated analytical capabilities with strong business acumen and cross-functional partnership to solve complex problems, improve processes, and deliver measurable value.\\n \\n \\n About BSRG\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
       "title": "Help Desk Technician",
-      "company": "Premium Waters",
-      "location": "Minneapolis, Hennepin County",
-      "posted": "2026-12-15T20:09:33Z",
-      "url": "https://www.adzuna.com/land/ad/6005604439?se=ng_btBH58RG5bK-i6wAoLA&utm_medium=api&utm_source=9f1063e3&v=0CEE50F41DF9A3EB5ED32A1AAF678EC20FA07430",
-      "description": "We are a growing business and need your help! Imagine a career in a growing business where we sell products that people love. Premium Waters, Inc. is an industry leader looking for a Help Desk Technician to join our team in Minneapolis (or Riverside). This position supports people make and sell products that everyone loves! Feel good knowing that you are part of a team that delivers healthy products that people look forward to receiving, and brands they know and trust, making this a fun job, in\u2026",
+      "company": "School District 54",
+      "location": "Schaumburg, Cook County",
+      "posted": "2026-12-16T10:01:03Z",
+      "url": "https://www.adzuna.com/land/ad/6006643524?se=4lvjCpH58RGnyNp6in2TQg&utm_medium=api&utm_source=9f1063e3&v=195EF3D8643A3D6B1C3961074DCD7D08DD2594A0",
+      "description": "Help Desk Technician Job Summary: The Help Desk Technician provides first-line technical support and outstanding customer service to district staff and students. This position serves as the primary point of contact for technology assistance, resolving technical issues while delivering a positive, professional, and customer-focused support experience. Working closely with the Help Desk Supervisor, Building Technicians, Endpoint Services, Information Systems, and other Technology Services teams, \u2026",
       "source": "Adzuna (redirect link)"
     },
     {
       "title": "Desktop Support Technician",
-      "company": "Candid8 - Engineering and IT Services",
-      "location": "Lake Edwards, Crow Wing County",
-      "posted": "2026-12-15T20:09:26Z",
-      "url": "https://www.adzuna.com/details/6005603864?utm_medium=api&utm_source=9f1063e3",
-      "description": "Band 2 Desktop Support Technician Park Rapids , MN Visa; US Citizens, GC, H4EAD, OPT Need local to MN REQUIREMENTS/EXPECTATIONS \u00b7 Prefer 3-5 years IT experience, including technical training \u00b7 Knowledge of Windows and Macintosh platforms, (including portables) and Microsoft Office suite of applications \u00b7 Experience with imaging windows 10 OS. (Must) \u00b7 Familiar with basic network concepts (e.g., TCP IP, Windows Networking, Ethernet) \u00b7 Networked printer experience (queue creation, server maintena\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Business Analyst",
-      "company": "HTC Global Services Inc",
-      "location": "Harg, Boone County",
-      "posted": "2026-12-15T20:09:24Z",
-      "url": "https://www.adzuna.com/details/6005603713?utm_medium=api&utm_source=9f1063e3",
-      "description": "Job Title:Senior Medicaid Business Analyst \u2013 IT Position Overview Work on complex, change-oriented healthcare IT initiatives supporting large-scale Medicaid system transformation projects. This opportunity is suited for an experienced Business Analyst who understands government IT environments, Medicaid business processes, and the importance of translating complex business needs into clear, actionable technical requirements. The Business Analyst will evaluate agency needs, current-state and fut\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Data Analyst II",
-      "company": "Pinnacle Technical Resources",
-      "location": "Allentown, Lehigh County",
-      "posted": "2026-12-15T20:09:17Z",
-      "url": "https://www.adzuna.com/land/ad/6005603191?se=otKfuhH58RGB_ojapJDCLA&utm_medium=api&utm_source=9f1063e3&v=04B9093122DDD7F3143E4D84BD3A7B9FC4257356",
-      "description": "Position: HR Data Warehouse Architect Location: Allentown Pennsylvania (Hybrid) Duration: 6 Months Pay Rate: $70/hr. on W2 Position Summary We are seeking an experienced HR Data Warehouse Architect to lead the re-architecture of our Snowflake-based HR data warehouse. This hands-on role will assess the current environment, define the target-state architecture, and deliver secure, governed, high-performing data products for workforce reporting and self-service analytics. The architect will optimi\u2026",
+      "company": "TEKsystems c/o Allegis Group",
+      "location": "Greenwood Village, Arapahoe County",
+      "posted": "2026-12-15T22:00:45Z",
+      "url": "https://www.adzuna.com/land/ad/6005679187?se=5o_WDJH58RGnyNp6in2TQg&utm_medium=api&utm_source=9f1063e3&v=8B7D0D335B00CC27FE4EDCFF9E418500D4B5876A",
+      "description": "Job Description We are seeking an experienced Desktop Support Engineer to provide advanced technical support across Windows, macOS, and iOS environments. This individual will be responsible for troubleshooting complex endpoint issues, supporting Microsoft 365 applications, managing IT service requests, and improving end-user computing operations through scripting and automation. The ideal candidate will have 34 years of desktop support experience, strong technical troubleshooting abilities, and\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
       "title": "Desktop Support Technician",
-      "company": "NuAxis Innovations",
-      "location": "Capitol Heights, Prince George's County",
-      "posted": "2026-12-15T20:09:07Z",
-      "url": "https://www.adzuna.com/details/6005602307?utm_medium=api&utm_source=9f1063e3",
-      "description": "We are a federal IT company on a mission to make customer experience (CX) the center of every government solution. Technology is our Passion. People are our Purpose. We know tech, but we love people. NuAxis is home to thinkers and feelers; engineers and artists. We work hard and support each other along the way. Teamwork is more than just a buzzword for us, it\u2019s a state of mind. We believe happy employees do amazing work, so join our team NOW! We are currently seeking a talented and motivated D\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Data Analyst II",
-      "company": "Pinnacle Technical Resources",
-      "location": "Monte Vista, Santa Clara County",
-      "posted": "2026-12-15T20:09:06Z",
-      "url": "https://www.adzuna.com/land/ad/6005602248?se=otKfuhH58RGB_ojapJDCLA&utm_medium=api&utm_source=9f1063e3&v=577E1068030A01535AF1F411F4FD61B7B7BB1F4E",
-      "description": "Position: Data Analyst II Location: Cupertino, California Duration: 6 months Job ID: 181865 Job Overview: The Data Analyst II will be responsible for transforming complex data into actionable insights that support strategic and operational decision making. This role involves collecting, cleaning, and analyzing large datasets, building reports and dashboards, and collaborating with cross-functional teams to understand business requirements. The ideal candidate brings strong analytical skills, at\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Data and Business Analyst",
-      "company": "Systems Plus, Inc.",
-      "location": "Capitol Heights, Prince George's County",
-      "posted": "2026-12-15T20:09:05Z",
-      "url": "https://www.adzuna.com/details/6005602089?utm_medium=api&utm_source=9f1063e3",
-      "description": "Got the Government Contractor Blues? Looking for a company that cares and goes beyond just filling another contract billet? Well, look no further! Experience this family-oriented company that takes pride in you and will help you grow where your passions lie. Holding many Defense & Federal government contracts around the globe, with Systems Plus, you have the opportunity to take on new and evolving challenges, aim beyond what you think you are capable of, and work in collaborative, dynamic, and \u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Tier 2 Help Desk Technician - Onsite",
-      "company": "Genesis10",
-      "location": "Highland Park, Dallas",
-      "posted": "2026-12-15T20:09:02Z",
-      "url": "https://www.adzuna.com/land/ad/6005601693?se=ng_btBH58RG5bK-i6wAoLA&utm_medium=api&utm_source=9f1063e3&v=789DDF1FB35EFC43FD554E647237CC9C0C2FFBD2",
-      "description": "Genesis10 is currently seeking a Tier 2 Help Desk Technician - Onsite position with a Public Transportation Agency located in Dallas, TX. This is a long-term contract opportunity. The role of the Tier 2 Help Desk Technician is to ensure proper computer operations so that end-users can carry out business tasks. This position provides phone and deskside support for basic hardware and software issues, requiring the ability to work independently with minimal supervision after an initial training pe\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "IT Business Analyst",
-      "company": "BC Forward",
-      "location": "Brooklyn, Cuyahoga County",
-      "posted": "2026-12-15T20:08:47Z",
-      "url": "https://www.adzuna.com/details/6005600758?utm_medium=api&utm_source=9f1063e3",
-      "description": "Job Title: IT Business Analyst Location:Brooklyn, OH Duration: Contract - 5 months Pay Range: $50/hr - $70/hr (W2) Job ID: 413228 About BCforward BCforward is a leading global IT consulting and workforce solutions firm providing services and support to Fortune 500 and government clients. Founded in 1998, BCforward has grown with our customers needs into a full-service business solutions provider. With delivery centers and offices across North America and India, we take pride in building long-te\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Business Analyst",
-      "company": "TPI Global Solutions",
-      "location": "Montgomery, Montgomery County",
-      "posted": "2026-12-15T20:08:41Z",
-      "url": "https://www.adzuna.com/details/6005600390?utm_medium=api&utm_source=9f1063e3",
-      "description": "Job Title: Business Analyst Contract Lenght: 12-18 months Contract Work Location: Candidate will work 100% onsite in Montgomery AL Job Description: We are seeking a business analyst to drive task management, requirements gathering, and stakeholder management for upcoming initiatives to implement AI in a proof-of-concept form for law enforcement purposes. In this role, you will bridge the gap between business needs and project delivery by defining detailed requirements, establishing clear projec\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Business Analyst",
-      "company": "BC Forward",
-      "location": "K-Town, Chicago",
-      "posted": "2026-12-15T20:08:36Z",
-      "url": "https://www.adzuna.com/details/6005600098?utm_medium=api&utm_source=9f1063e3",
-      "description": "Job Title: Business Analyst Location: Chicago, IL or Minneapolis, MN (Hybrid: 3 days onsite, 2 days WFH) Duration: Contract - 12 months, possibility of extension Pay Range: $62.06/hr Job ID: 413032 Primary worksites: 190 S La Salle St, Chicago, Illinois 60603 220 S 6th St, Minneapolis, Minnesota 55402 Parking: Depends on final location. Work Schedule: Monday to Friday, 8:00 a.m. to 5:00 p.m. About BCforward BCforward is a leading global IT consulting and workforce solutions firm providing servi\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Senior Data Analyst",
-      "company": "Genesis10",
-      "location": "Jersey City, Hudson County",
-      "posted": "2026-12-15T20:08:24Z",
-      "url": "https://www.adzuna.com/land/ad/6005599433?se=otKfuhH58RGB_ojapJDCLA&utm_medium=api&utm_source=9f1063e3&v=159C9FBE27E481118F04463CA74E93510844F195",
-      "description": "Genesis10 is currently seeking a Senior Data Analyst position with a Global Financial Institution located in Jersey City, NJ. This is a 3 month hybrid contract opportunity. This role supports the Insider Risk team by analyzing data sources and establishing technical requirements for upstream system integration. The ideal candidate will partner with business stakeholders and data development teams to scrub source data, understand data warehouse feeds, and create technical specifications for risk\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Business Analyst - MMIS",
-      "company": "The Computer Merchant, Ltd",
-      "location": "Norfolk Downs, Norfolk County",
-      "posted": "2026-12-15T20:08:24Z",
-      "url": "https://www.adzuna.com/details/6005599414?utm_medium=api&utm_source=9f1063e3",
-      "description": "JOB TITLE: Business Analyst-MMIS JOB LOCATION: Quincy MA WAGE RANGE*: $60-$65 JOB NUMBER: ITS87-EHS-FY27-BUSANALYST-009 JOB DESCRIPTION: MH IT team is seeking to hire a full-time Senior BA that will be part of the MMIS Managed Care / Member teams. The Senior BA will serve as the business liaison between the business community and the system developers to ensure that the MMIS system changes function correctly, meet the policy requirements and confirm to all the applicable federal and state regul\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Genesis10",
-      "location": "Jersey City, Hudson County",
-      "posted": "2026-12-15T20:08:22Z",
-      "url": "https://www.adzuna.com/land/ad/6005599280?se=otKfuhH58RGB_ojapJDCLA&utm_medium=api&utm_source=9f1063e3&v=1389050D7F41611F8094E62DA50ADDDD9B49E09E",
-      "description": "Genesis10 is currently seeking a Data Analyst with a Major Financial Institution located in Jersey City, NJ. This is a hybrid 3 month contract opportunity. This role supports the Cyber Data Operations team focused on Governance, Risk, and Compliance (GRC) program initiatives and third-party automation efforts. The ideal candidate will analyze upstream data sources, define technical requirements, and perform data scrubbing while collaborating closely with business stakeholders and data developme\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Business Analyst 5",
-      "company": "HTC Global Services Inc",
-      "location": "Lansing, Ingham County",
-      "posted": "2026-12-15T20:08:20Z",
-      "url": "https://www.adzuna.com/details/6005599189?utm_medium=api&utm_source=9f1063e3",
-      "description": "Job Title: Senior Business Analyst \u2013 Agile, Waterfall & Requirements Documentation Position Overview This role offers the opportunity to work across business and technology teams to translate business needs into clear, actionable system requirements. The Senior Business Analyst will drive requirements gathering, analyze current and future-state business processes, and ensure project teams have the documentation needed to deliver effective IT solutions. The ideal candidate brings strong experien\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "AI Data Analyst",
-      "company": "Aquestive Therapeutics Inc.",
-      "location": "Warren, Somerset County",
-      "posted": "2026-12-15T20:08:19Z",
-      "url": "https://www.adzuna.com/land/ad/6005599111?se=otKfuhH58RGB_ojapJDCLA&utm_medium=api&utm_source=9f1063e3&v=55B1ADCC2B29AB971DE3ACC7A0AB73080FA1991E",
-      "description": "Job Summary: The AI Data Analyst transforms business questions and complex data into trusted analyses, dashboards, predictive insights, and responsible AI-enabled solutions. This role combines analytics, reporting, visualization, and emerging AI technologies to improve operational efficiency and business performance. The ideal candidate is a recent Master\u2019s graduate or early-career professional who is passionate about data, technology, and solving business challenges in a growing biopharmaceuti\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "QA Technician - 3rd Shift",
-      "company": "Alpha Baking Co., Inc.",
-      "location": "South Austin, Chicago",
-      "posted": "2026-12-15T20:07:39Z",
-      "url": "https://www.adzuna.com/details/6005597271?utm_medium=api&utm_source=9f1063e3",
-      "description": "Key Responsibilities: Conduct routine quality checks on raw materials, in-process products, and finished goods to ensure compliance with company and regulatory standards. Monitor and document production processes, including weight, temperature, and packaging inspections. Perform GMP (Good Manufacturing Practices) audits and enforce food safety protocols throughout the facility. Collect and analyze samples for microbial, moisture, and other quality testing. Assist in investigating and documentin\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Senior Data Analyst",
-      "company": "Pinnacle Technical Resources",
-      "location": "Fort Worth, Tarrant County",
-      "posted": "2026-12-15T20:07:30Z",
-      "url": "https://www.adzuna.com/land/ad/6005596501?se=otKfuhH58RGB_ojapJDCLA&utm_medium=api&utm_source=9f1063e3&v=84B5CEFFD48AF04C729A26F76A789EADC3313C8F",
-      "description": "Position: Senior Data Analyst/Architect/Engineer Location: Fort Worth, Texas Duration: Contract Job Overview: The Senior Data Analyst/Architect/Engineer will support supply chain decision-making through advanced analytics, reporting, dashboard development, data querying, and cloud-based database design. This role will translate complex supply chain, inventory, sourcing, equipment, and operational data into accurate, actionable insights that improve planning, performance, compliance, and continu\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Senior Data Analyst",
-      "company": "Pinnacle Technical Resources",
-      "location": "Fort Worth, Tarrant County",
-      "posted": "2026-12-15T20:07:23Z",
-      "url": "https://www.adzuna.com/land/ad/6005595983?se=otKfuhH58RGB_ojapJDCLA&utm_medium=api&utm_source=9f1063e3&v=DA3031AD94871EB4CB509EA8F57932193F50E731",
-      "description": "Position: Senior Data Analyst Location: Fort Worth, Texas Duration: Contract Job ID: 179465 Job Overview: The Senior Data Analyst will play a critical role in analyzing and interpreting complex data to support business decision-making processes. This position requires a detail-oriented professional with strong analytical skills and the ability to work collaboratively with cross-functional teams. The ideal candidate will have experience in data visualization, statistical analysis, and data manag\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Business Analyst III",
-      "company": "Pinnacle Technical Resources",
-      "location": "Holy, Santa Clara County",
-      "posted": "2026-12-15T20:07:10Z",
-      "url": "https://www.adzuna.com/details/6005594967?utm_medium=api&utm_source=9f1063e3",
-      "description": "Position: Business Analyst III Location: Santa Clara, California Duration: Contract Job ID: 171387 Job Overview: We are seeking a highly skilled and experienced Business Analyst III to join our team in Santa Clara, California. The ideal candidate will play a critical role in analyzing business needs, identifying solutions, and ensuring the successful implementation of projects. This is a contract position that requires a detail-oriented professional with excellent analytical and communication s\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Business Analyst III",
-      "company": "Pinnacle Technical Resources",
-      "location": "Monte Vista, Santa Clara County",
-      "posted": "2026-12-15T20:07:10Z",
-      "url": "https://www.adzuna.com/details/6005594981?utm_medium=api&utm_source=9f1063e3",
-      "description": "Position: Business Analyst III (TV Engagement Optimization Lead, Live Sports & Entertainment) Location: Cupertino, CA OR Culver City, CA (Hybrid) Duration: 12 Months Pay rate: $70/hr - 78/hr 180261 Apple TV Engagement Optimization Lead \u2014 Live Sports & Entertainment Job Description: Client TV Engagement Optimization Lead \u2014 Live Sports and Entertainment The requisite impact of this role on both Client TV as a platform and Client TV as a service will be significant. In working cross-functionally w\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Data Analyst II",
-      "company": "Pinnacle Technical Resources",
-      "location": "Monte Vista, Santa Clara County",
-      "posted": "2026-12-15T20:07:07Z",
-      "url": "https://www.adzuna.com/land/ad/6005594705?se=otKfuhH58RGB_ojapJDCLA&utm_medium=api&utm_source=9f1063e3&v=0C7DBC9C45AE207E5DB813468AE5303BE0E37833",
-      "description": "Position: Compliance Analyst Location: Cupertino, CA (Hybrid) Duration: 6 Months Pay rate: $45/hr to 48.5/hr 180347 Job Description: Compliance Analyst Candidates will possess the following essential skills: Exceptional communication and analytical skills. High level of attention to detail. Strong teamwork and relationship-building skills. Ability to work alone or part of a team based on project needs. Ability to manage several projects simultaneously. Experience conducting due diligence resear\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Business Analyst III",
-      "company": "Pinnacle Technical Resources",
-      "location": "Holy, Santa Clara County",
-      "posted": "2026-12-15T20:07:03Z",
-      "url": "https://www.adzuna.com/details/6005594430?utm_medium=api&utm_source=9f1063e3",
-      "description": "Position: Business Analyst III Location: Santa Clara, California Duration: Contract Job ID: 171417 Job Overview: We are seeking a highly skilled and experienced Business Analyst III to join our team in Santa Clara, California. The ideal candidate will play a critical role in analyzing business needs, identifying solutions, and ensuring the successful implementation of projects. This is a contract position that requires a detail-oriented professional with excellent communication and problem-solv\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Data Analyst",
-      "company": "Keller North America, Inc.",
-      "location": "Narragansett, Washington County",
-      "posted": "2026-12-15T20:06:53Z",
-      "url": "https://www.adzuna.com/land/ad/6005593650?se=otKfuhH58RGB_ojapJDCLA&utm_medium=api&utm_source=9f1063e3&v=0D280E0CEE6B6E27E1905FEE138B49F5B8ECA6ED",
-      "description": "Company Logo Overview Are you looking for a variety of challenges? Come join GEO-Instruments to be part of our dynamic team, work on major projects, have fun with cutting-edge technology, and meet a wide range of professionals! GEO-Instruments, a subsidiary of Keller specializing in geotechnical and structural instrumentation projects, as well as vibration and noise monitoring and control, is recognized internationally for its expertise. We provide tailored and innovative solutions for instrume\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Business Analyst III",
-      "company": "Pinnacle Technical Resources",
-      "location": "Sunnyvale, Santa Clara County",
-      "posted": "2026-12-15T20:06:53Z",
-      "url": "https://www.adzuna.com/details/6005593673?utm_medium=api&utm_source=9f1063e3",
-      "description": "Position: Contact Center GSSM (Global Sourcing & Supply Manager) Location: Sunnyvale, CA (Hybrid) Duration: 9 Months Pay rate: $65/hr - $68/hr 180353 Note: focused on sourcing (RFP execution, negotiating cost with suppliers, a plus if they have done labor related negotiations or have contact center sourcing experience). Job Description: - Develop a nuanced understanding of the contact center commodity landscape identify changes in buyer and supplier power and use industry dynamics to Apple\u2019s ad\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Business Analyst",
-      "company": "The Computer Merchant, Ltd",
-      "location": "Boston, Suffolk County",
-      "posted": "2026-12-15T20:06:43Z",
-      "url": "https://www.adzuna.com/details/6005592816?utm_medium=api&utm_source=9f1063e3",
-      "description": "JOB TITLE: Business Analyst JOB LOCATION: Boston, MA WAGE RANGE*: $55 - 60/ hour JOB NUMBER: 243317-1 REQUIRED EXPERIENCE: 10 years of experience in Financial or Asset Services as a program manager or product owner, delivering high impact, cross functional initiatives across global teams and business units \u2022 Bachelor's degree in Finance, Technology, or an equivalent field \u2022 Strong understanding of risk management, controls, and controls design frameworks \u2022 Solid knowledge of the institutional m\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Debug Test Technician",
-      "company": "Coast Staffing",
-      "location": "Farmers Branch, Dallas",
-      "posted": "2026-12-15T20:06:34Z",
-      "url": "https://www.adzuna.com/land/ad/6005592141?se=0oyTuRH58RGqHfzX757Zeg&utm_medium=api&utm_source=9f1063e3&v=40A5A5F74038343F3DA90AFC113C5B615EDF17D0",
-      "description": "Job Purpose The Debug Technician is responsible for troubleshooting, diagnosing, repairing, and validating electronic and electro-mechanical assemblies to ensure products meet established performance and quality standards. This position requires the ability to identify root causes of product failures, perform component-level repairs, interpret engineering documentation, and operate electronic test equipment.The Debug Technician works closely with engineering, manufacturing, and quality teams to\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Business Analyst",
-      "company": "HTC Global Services Inc",
-      "location": "Market, Richland County",
-      "posted": "2026-12-15T20:04:54Z",
-      "url": "https://www.adzuna.com/details/6005583966?utm_medium=api&utm_source=9f1063e3",
-      "description": "Job Title:Business Analyst \u2013 Web Applications, SQL & Testing Position Overview Work on business-critical web applications supporting child support and employer new hire services. This role combines business analysis, website enhancement, workflow development, backend data analysis, and application testing to improve application functionality and end-user experience. The Business Analyst will collaborate with business stakeholders, functional leads, and development teams to translate business re\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "QA Technician - 3rd Shift",
-      "company": "Alpha Baking Co., Inc.",
-      "location": "La Porte, LaPorte County",
-      "posted": "2026-12-15T20:04:46Z",
-      "url": "https://www.adzuna.com/details/6005583302?utm_medium=api&utm_source=9f1063e3",
-      "description": "Duties and Responsibilities: - Understand all of the operations of the production line - Demonstrate a working knowledge of all essential Quality and Food Safety Programs and assist in Regulatory audits - Member of the plant Internal Audit Team - Understand, monitor, and report violations of GMP, Food Safety Compliance, plant security, and safety policies - Work with production to ensure all products meet specifications - Monitor finished product specifications as required - Enact HOLD procedur\u2026",
+      "company": "TEKsystems c/o Allegis Group",
+      "location": "Old River-Winfree, Chambers County",
+      "posted": "2026-12-15T22:00:45Z",
+      "url": "https://www.adzuna.com/land/ad/6005679189?se=5o_WDJH58RGnyNp6in2TQg&utm_medium=api&utm_source=9f1063e3&v=1A1F93DBDEA0910D03E7278F8C8B37CEC82423B7",
+      "description": "Description Heavy on customer service Job Description Deploy and support network equipment at field locations, following guidelines provided. Support end user devices, applications and consult with business needs to provide the proper solutions. Skills Desktop, Windows 10, Hardware, Active directory, Support, Troubleshooting, Customer service, Technical support Top Skills Details Desktop,Windows 10,Hardware,Active directory Additional Skills & Qualifications Additional Skills & Qualifications C\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -277,26 +43,8 @@
       "company": "Conduent State Healthcare, LLC",
       "location": "US",
       "posted": "2026-12-15T19:27:28Z",
-      "url": "https://www.adzuna.com/land/ad/6005561944?se=-kZ9uxH58RGXkbzMuQQ19w&utm_medium=api&utm_source=9f1063e3&v=8C49F9D3CCB40C8D15695B1B6F27ABEDBA4A1245",
+      "url": "https://www.adzuna.com/land/ad/6005561944?se=iMcBEpH58RGnyNp6in2TQg&utm_medium=api&utm_source=9f1063e3&v=8C49F9D3CCB40C8D15695B1B6F27ABEDBA4A1245",
       "description": "Through our dedicated associates, Conduent delivers mission-critical services and solutions on behalf of Fortune 100 companies and over 500 governments - creating exceptional outcomes for our clients and the millions of people who count on them. You have an opportunity to personally thrive, make a difference and be part of a culture where individuality is noticed and valued every day. Role: Microsoft Power Pages Configuration Specialist / Business Analyst Position Summary: We are seeking a high\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Senior Business Analyst \u2013 Claims module",
-      "company": "Conduent State Healthcare, LLC",
-      "location": "US",
-      "posted": "2026-12-15T19:27:28Z",
-      "url": "https://www.adzuna.com/land/ad/6005561959?se=-kZ9uxH58RGXkbzMuQQ19w&utm_medium=api&utm_source=9f1063e3&v=8EB37AE49AE7BF36FBDAEE71EBECD4D8ADD7C3E5",
-      "description": "Through our dedicated associates, Conduent delivers mission-critical services and solutions on behalf of Fortune 100 companies and over 500 governments - creating exceptional outcomes for our clients and the millions of people who count on them. You have an opportunity to personally thrive, make a difference and be part of a culture where individuality is noticed and valued every day. Senior Business Analyst \u2013 Claims module: Summary: Play the role of Claims Domain lead for MMIS health care proj\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Desktop Support Technician",
-      "company": "Elite Workforce Inc",
-      "location": "Raleigh, Wake County",
-      "posted": "2026-12-15T12:03:30Z",
-      "url": "https://www.adzuna.com/land/ad/6005272045?se=6PPDthH58RGXkbzMuQQ19w&utm_medium=api&utm_source=9f1063e3&v=40D73140D7356E84FDDBD725FD1F94F52523141A",
-      "description": "Position: Desktop Support Technician Location: Raleigh, NC Client: State of North Carolina Duration: 12 Months Job Description: Seeking a customer-focused Desktop Support Technician to provide Tier 1/Tier 2 support to end users in a hybrid work environment. This role combines onsite and remote troubleshooting with hardware deployment, software support, and ticket management. Support Windows laptops, desktops, monitors, printers, and mobile devices. Image, configure, deploy, and track IT hardwar\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -304,8 +52,17 @@
       "company": "TEKsystems c/o Allegis Group",
       "location": "La Cienga, Santa Fe County",
       "posted": "2026-12-15T09:55:52Z",
-      "url": "https://www.adzuna.com/land/ad/6005146343?se=VKbYtRH58RGpmcPRPAgy-A&utm_medium=api&utm_source=9f1063e3&v=3B8B2518068F260125655A00E60C3FB5B4B8D4E6",
+      "url": "https://www.adzuna.com/land/ad/6005146343?se=htflC5H58RGPc_XzyBVRNw&utm_medium=api&utm_source=9f1063e3&v=3B8B2518068F260125655A00E60C3FB5B4B8D4E6",
       "description": "Actively seeking multiple Help Desk/Technical Support Technicians to support enterprise level State Government entities. Ideal candidate has at least 1 year of professional experience, with aptitude to learn IT. Job Type & Location This is a Contract position based out of Santa Fe, NM. Pay and Benefits The pay range for this position is $20.00 - $24.00/hr. Individual compensation offered for this position within this range will depend on many factors, including qualifications, skills, relevant \u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Business Analyst",
+      "company": "Evolver",
+      "location": "Mount Rainier, Prince George's County",
+      "posted": "2026-12-15T09:54:12Z",
+      "url": "https://www.adzuna.com/land/ad/6005146002?se=iMcBEpH58RGnyNp6in2TQg&utm_medium=api&utm_source=9f1063e3&v=EC6C96EB092B8BB12BE6963BD954D41A4357D06F",
+      "description": "Evolver is an information technology, cybersecurity, and digital transformation company supporting national defense, federal civilian agencies, and Fortune 500 organizations. We help customers secure critical systems, modernize enterprise technology, and solve complex operational challenges through integrated technology capabilities spanning cybersecurity, enterprise IT infrastructure, cloud, software development, data analytics, legal technology and eDiscovery, applied AI, and electronic secur\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -313,7 +70,7 @@
       "company": "srs pharmacy systems",
       "location": "US",
       "posted": "2026-12-15T07:31:04Z",
-      "url": "https://www.adzuna.com/land/ad/6005000726?se=VKbYtRH58RGpmcPRPAgy-A&utm_medium=api&utm_source=9f1063e3&v=415048ED5D0480B0FD614D198031C58B31AC248C",
+      "url": "https://www.adzuna.com/land/ad/6005000726?se=htflC5H58RGPc_XzyBVRNw&utm_medium=api&utm_source=9f1063e3&v=415048ED5D0480B0FD614D198031C58B31AC248C",
       "description": "Looking for an IT/Systems support role where you can dive into Linux, database, and system-level troubleshooting rather than reading off a call center script? If you enjoy figuring out why something isn't working, not simply following a troubleshooting script, this may be the opportunity you're looking for. At SRS Pharmacy Systems, our Technical Support Specialists work hands-on with Linux environments, databases, hardware, networking, system configurations, and software troubleshooting. You'll\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -322,7 +79,7 @@
       "company": "Jobot",
       "location": "West Buechel, Jefferson County",
       "posted": "2026-12-15T03:41:16Z",
-      "url": "https://www.adzuna.com/land/ad/6004837358?se=CG6guBH58RGXkbzMuQQ19w&utm_medium=api&utm_source=9f1063e3&v=AD97CB9FF815FDF87532AB69A65558E713232302",
+      "url": "https://www.adzuna.com/land/ad/6004837358?se=YDrODpH58RGdMLHS8Wu_gw&utm_medium=api&utm_source=9f1063e3&v=AD97CB9FF815FDF87532AB69A65558E713232302",
       "description": "QA Technician/$$$/First Shift This Jobot Job is hosted by: Evan Flynn Are you a fit? Easy Apply now by clicking the \"Quick Apply\" button and sending us your resume. Salary: $30 - $33 per hour A bit about us: Our client is a growing, established manufacturer serving highly specialized end markets. With a strong operational footprint and continued investment in the business, the organization offers a hands-on environment where leaders have significant visibility and the opportunity to directly in\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -331,7 +88,7 @@
       "company": "Judge Group, Inc.",
       "location": "Dunedin, Pinellas County",
       "posted": "2026-12-14T21:52:23Z",
-      "url": "https://www.adzuna.com/land/ad/6004459442?se=VKbYtRH58RGpmcPRPAgy-A&utm_medium=api&utm_source=9f1063e3&v=BE244B70017545BF94996650A125602F46C7FB32",
+      "url": "https://www.adzuna.com/land/ad/6004459442?se=htflC5H58RGPc_XzyBVRNw&utm_medium=api&utm_source=9f1063e3&v=BE244B70017545BF94996650A125602F46C7FB32",
       "description": "Location: Clearwater, FL Salary: $35.00 USD Hourly - $42.00 USD Hourly Description: Sr Technical Support Specialist Location: Clearwater, FL (Onsite) About the Role We are seeking an experienced Sr Technical Support Specialist to manage, maintain, and optimize IT infrastructure. This role will serve as the escalation point for complex technical issues, lead infrastructure improvements, ensure system security and reliability, and provide technical guidance to support staff. Key Responsibilities \u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -340,26 +97,17 @@
       "company": "CLPS Global",
       "location": "US",
       "posted": "2026-12-14T19:57:58Z",
-      "url": "https://www.adzuna.com/land/ad/6004346855?se=lMS0txH58RGasIjh1W7pVw&utm_medium=api&utm_source=9f1063e3&v=2E871261FE8D853935398A2C1C1AF96A55D199FC",
+      "url": "https://www.adzuna.com/land/ad/6004346855?se=uJ_VDZH58RGnyNp6in2TQg&utm_medium=api&utm_source=9f1063e3&v=2E871261FE8D853935398A2C1C1AF96A55D199FC",
       "description": "Job Description: Role: IT Support Specialist Location: Toronto, Ontario, Canada (Hybrid/ Remote) Employment: Contract Key Responsibilities 1.Issue Resolution & Support: Responsible for analyzing, tracking, and resolving online system issues, providing rapid response to customer service and internal business colleagues to ensure timely handling of feedback. 2.Product Quality Improvement: Analyze and summarize recurring issues, relaying insights back to product and development teams to enhance pr\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
-      "title": "Help Desk Technician",
-      "company": "Insight Global",
-      "location": "Foxboro, Norfolk County",
-      "posted": "2026-12-14T08:26:04Z",
-      "url": "https://www.adzuna.com/land/ad/6003786446?se=ng_btBH58RG5bK-i6wAoLA&utm_medium=api&utm_source=9f1063e3&v=C7BE1BA89098286E547554AFC5894D7659F9BC1B",
-      "description": "Job Description Insight Global is looking for a Remote Help Desk Technician to provide IT support to end users in a part-time capacity, working 3 days per week. This individual will serve as a primary point of contact for technical assistance, troubleshooting hardware, software, and Microsoft 365-related issues to ensure employees can work efficiently. The Help Desk Technician will be responsible for managing incoming support tickets, diagnosing and resolving technical issues remotely, assistin\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Quality Business Analyst",
-      "company": "Leidos",
-      "location": "Madison, Madison County",
-      "posted": "2026-12-14T07:44:55Z",
-      "url": "https://www.adzuna.com/land/ad/6003671503?se=-kZ9uxH58RGXkbzMuQQ19w&utm_medium=api&utm_source=9f1063e3&v=4ECD935097DED7469CE3C42F2AD6374600076482",
-      "description": "Leidos seeks a Quality Business Analyst to support defense programs by turning program, supplier, and quality data into reliable metrics and insights. The role owns reporting and Power BI dashboards, analyzes quality and mission assurance processes, prepares inspection and audit data packages, tracks corrective actions, and identifies emerging risks for program leadership. Gather and document requirements for quality metrics, reporting, data packages, dashboards, and process changes. Analyze qu\u2026",
+      "title": "Project Manager/Business Analyst for a Change the Bank transformation project",
+      "company": "Select Solutions Group, LLC",
+      "location": "New York City, New York",
+      "posted": "2026-12-13T13:59:13Z",
+      "url": "https://www.adzuna.com/land/ad/6002809169?se=iMcBEpH58RGnyNp6in2TQg&utm_medium=api&utm_source=9f1063e3&v=1020B1E5101B5416D30E90E7DD2025532710EE4D",
+      "description": "Job Description Job Description Project Manager/Business Analyst for a Change the Bank transformation project. Qualified candidates will support changes to wealth management systems and workflows.",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -367,7 +115,7 @@
       "company": "Actalent",
       "location": "Pleasant Prairie, Kenosha County",
       "posted": "2026-12-13T08:20:53Z",
-      "url": "https://www.adzuna.com/land/ad/6002564587?se=CG6guBH58RGXkbzMuQQ19w&utm_medium=api&utm_source=9f1063e3&v=E8B6CDC95629B458F8C0258097F329DA22CFBBDB",
+      "url": "https://www.adzuna.com/land/ad/6002564587?se=YDrODpH58RGdMLHS8Wu_gw&utm_medium=api&utm_source=9f1063e3&v=E8B6CDC95629B458F8C0258097F329DA22CFBBDB",
       "description": "Job Title: QA Technician Responsibilities  Conduct quality checks on the production floor once per hour, including label verification and inspection for dents or deformities.  Utilize Certifications of Analysis to ensure products meet specifications and handle regulatory work.  Collect and test samples in the laboratory, performing solids tests, titratable acidity, salt tests, and Brookfield viscosity tests.  Conduct regular taste testing of products, which could occur as frequently as every ho\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -376,7 +124,7 @@
       "company": "Hussmann Corporation",
       "location": "Bridgeton, Saint Louis County",
       "posted": "2026-12-12T08:24:12Z",
-      "url": "https://www.adzuna.com/land/ad/6001268046?se=VKbYtRH58RGpmcPRPAgy-A&utm_medium=api&utm_source=9f1063e3&v=8FCFB2071D50B960FC634F94A7433553BEF76E83",
+      "url": "https://www.adzuna.com/land/ad/6001268046?se=htflC5H58RGPc_XzyBVRNw&utm_medium=api&utm_source=9f1063e3&v=8FCFB2071D50B960FC634F94A7433553BEF76E83",
       "description": "Overview The Technician Support Specialist serves as a senior technical resource for service technicians who need assistance diagnosing and resolving complex commercial refrigeration and HVAC/R issues. The role provides timely, practical guidance by telephone, video, or other approved remote communication methods. This position is designed for an experienced Master Technician who can apply advanced field knowledge to help technicians troubleshoot. Responsibilities Remote Technical Support  Resp\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -385,7 +133,7 @@
       "company": "Kelly Services",
       "location": "Happy Valley, Clackamas County",
       "posted": "2026-12-12T08:21:40Z",
-      "url": "https://www.adzuna.com/land/ad/6001251778?se=CG6guBH58RGXkbzMuQQ19w&utm_medium=api&utm_source=9f1063e3&v=3E567F8F749C31A5C1BB3F153924D664F1F1FB8E",
+      "url": "https://www.adzuna.com/land/ad/6001251778?se=YDrODpH58RGdMLHS8Wu_gw&utm_medium=api&utm_source=9f1063e3&v=3E567F8F749C31A5C1BB3F153924D664F1F1FB8E",
       "description": "Finding a job that fits your lifestyle isn't always easy. That's where Kelly comes in. We're seeking a QA Technician I to work at a premier client in Clackamas, OR 97015. Job Details: Job Duration: 4 Months Shift: 1st Shift 6 am to 2:30 pm. Sun, Mon, Tue, Wed & Saturday shifts Job Description: As a Quality Assurance Tech at our milk plant, you'll be responsible for ensuring the quality and safety of our products. Your duties will include conducting inspections of raw materials, monitoring produ\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -394,7 +142,7 @@
       "company": "Eliassen Group",
       "location": "Santa Ana, Orange County",
       "posted": "2026-12-12T07:44:19Z",
-      "url": "https://www.adzuna.com/land/ad/6001169032?se=6PPDthH58RGXkbzMuQQ19w&utm_medium=api&utm_source=9f1063e3&v=A3FE06085CA2E386E136417D744CD3FAE5249C49",
+      "url": "https://www.adzuna.com/land/ad/6001169032?se=5o_WDJH58RGnyNp6in2TQg&utm_medium=api&utm_source=9f1063e3&v=A3FE06085CA2E386E136417D744CD3FAE5249C49",
       "description": "Description: On-site in Santa Ana, CA Our client seeks an entry-level Desktop Support Technician to provide deskside support for end users across multiple nearby buildings in Santa Ana, CA. The role focuses on Windows desktop installation, configuration, administration, and troubleshooting for hardware, software, and mobile devices. The position requires clear communication, customer service, reliable transportation, and experience with Windows 11 and OS refresh efforts. Some off-hours support \u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -403,7 +151,7 @@
       "company": "TEKsystems c/o Allegis Group",
       "location": "Powell, Knox County",
       "posted": "2026-12-11T21:45:46Z",
-      "url": "https://www.adzuna.com/land/ad/6000488102?se=ng_btBH58RG5bK-i6wAoLA&utm_medium=api&utm_source=9f1063e3&v=2AE9A8C507D382CEF2AB2A10F4B6EEB2D89243F5",
+      "url": "https://www.adzuna.com/land/ad/6000488102?se=4lvjCpH58RGnyNp6in2TQg&utm_medium=api&utm_source=9f1063e3&v=2AE9A8C507D382CEF2AB2A10F4B6EEB2D89243F5",
       "description": "Description Our client is looking to add a help desk technician to their team on a 6-month contract to hire basis. The system uses RFID technology to monitor inventory levels and track medical device/consumable usage for healthcare providers and integrates the data into providers' existing IT systems. The team gets about 400-500 tickets/month and uses a Salesforce ticketing system. Techs should have a solid understanding of IT basics/fundamentals. Big on career advancement and growth opportunit\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -412,7 +160,7 @@
       "company": "Chenega MIOS",
       "location": "Lorton, Fairfax County",
       "posted": "2026-12-11T21:42:33Z",
-      "url": "https://www.adzuna.com/land/ad/6000487447?se=ng_btBH58RG5bK-i6wAoLA&utm_medium=api&utm_source=9f1063e3&v=DFE3E4B7E9DDCB84ACEE47705A32B81857525414",
+      "url": "https://www.adzuna.com/land/ad/6000487447?se=4lvjCpH58RGnyNp6in2TQg&utm_medium=api&utm_source=9f1063e3&v=DFE3E4B7E9DDCB84ACEE47705A32B81857525414",
       "description": "Req ID: 47783 Summary Help Desk Technician (Tier 1) Remote Are you ready to enhance your skills and build your career in a rapidly evolving business climate? Are you looking for a career where professional development is embedded in your employers core culture? If so, Chenega Military, Intelligence & Operations Support (MIOS) could be the place for you! Join our team of professionals who support large-scale government operations by leveraging cutting-edge technology and take your career to the \u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -421,7 +169,7 @@
       "company": "Chenega MIOS",
       "location": "Lorton, Fairfax County",
       "posted": "2026-12-11T21:42:33Z",
-      "url": "https://www.adzuna.com/land/ad/6000487452?se=ng_btBH58RG5bK-i6wAoLA&utm_medium=api&utm_source=9f1063e3&v=EE2A7E113BAF8DBAE29E3BCFC5A5F01D79AB910D",
+      "url": "https://www.adzuna.com/land/ad/6000487452?se=4lvjCpH58RGnyNp6in2TQg&utm_medium=api&utm_source=9f1063e3&v=EE2A7E113BAF8DBAE29E3BCFC5A5F01D79AB910D",
       "description": "Req ID: 47785 Summary Help Desk Technician (Tier 2) Remote Are you ready to enhance your skills and build your career in a rapidly evolving business climate? Are you looking for a career where professional development is embedded in your employers core culture? If so, Chenega Military, Intelligence & Operations Support (MIOS) could be the place for you! Join our team of professionals who support large-scale government operations by leveraging cutting-edge technology and take your career to the \u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -430,26 +178,8 @@
       "company": "TEKsystems c/o Allegis Group",
       "location": "Glendale, Denver",
       "posted": "2026-12-11T21:42:29Z",
-      "url": "https://www.adzuna.com/land/ad/6000487409?se=ng_btBH58RG5bK-i6wAoLA&utm_medium=api&utm_source=9f1063e3&v=41C2A1532AA309165E920CBA616D0442EAC605FA",
+      "url": "https://www.adzuna.com/land/ad/6000487409?se=4lvjCpH58RGnyNp6in2TQg&utm_medium=api&utm_source=9f1063e3&v=41C2A1532AA309165E920CBA616D0442EAC605FA",
       "description": "Job Overview We are seeking an experienced, customer-focused Help Desk Technician to support the State of Colorado's public assistance programs. This opportunity is ideal for individuals with a strong background in call center customer service, technical troubleshooting, and helping customers navigate online platforms and applications. In this role, you will provide inbound technical support to individuals accessing their Colorado PEAK accounts, assisting with account access, password resets, a\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "IT Support Specialist (Bilingual)",
-      "company": "STS Technical Services",
-      "location": "West Milwaukee, Milwaukee County",
-      "posted": "2026-12-11T15:14:46Z",
-      "url": "https://www.adzuna.com/land/ad/6000115392?se=lMS0txH58RGasIjh1W7pVw&utm_medium=api&utm_source=9f1063e3&v=EB6BE06D85596C33F14FF66571511C4916A50D42",
-      "description": "STS Technical Services is hiring an IT Support Specialist in Milwaukee, Wisconsin. This role provides Level 1 and Level 2 technical support across office and manufacturing operations. The ideal candidate is comfortable troubleshooting end-user issues, supporting Windows and Microsoft 365 environments, managing basic Active Directory tasks and working directly with employees across a fast-paced production environment. Bilingual English and Spanish communication skills are required. Position Over\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Repair & Debug Technician",
-      "company": "PDS Tech",
-      "location": "Mount Pleasant, Racine County",
-      "posted": "2026-12-11T08:25:41Z",
-      "url": "https://www.adzuna.com/details/5999757378?utm_medium=api&utm_source=9f1063e3",
-      "description": "Repair Debug Technician - Direct Hire  Racine - Mount Pleasant, WI 1st, 2nd and 3rd Shifts \u2013 High Focus on 2nd shift Skills: SMT Machine experience, Soldering, Blueprint Reading The Repair Debug Technician will perform troubleshooting, hands-on soldering repair for defective circuit boards & RMA field return PCAs. Responsibilities: Repair RMA return defective circuit boards. Work closely with Failure Analysis Engineer (FAE) for PCAs troubleshooting and provide root-cause diagnostic feedback. Ha\u2026",
       "source": "Adzuna (redirect link)"
     }
   ]
