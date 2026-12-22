@@ -1,7 +1,25 @@
 {
-  "last_updated": "2026-12-21T20:42:23.735982+00:00",
+  "last_updated": "2026-12-22T03:39:16.129409+00:00",
   "freshness_window_days": 5,
   "jobs": [
+    {
+      "title": "QA Technician",
+      "company": "Tito's Handmade Vodka",
+      "location": "Colton, Travis County",
+      "posted": "2026-12-21T17:43:45Z",
+      "url": "https://www.adzuna.com/details/6016321718?utm_medium=api&utm_source=9f1063e3",
+      "description": "QA Technicians perform routine quality checks on materials and finished goods throughout the production process. They support automated inspection systems, document findings accurately, and serve as a key link between Bottling, Maintenance, Warehouse, Inventory, and Quality teams by communicating quality related issues. Responsibilities: \u2022 Visually inspect product and packaging materials for defects, communicating critical defects and trending issues to department leadership and coworkers. \u2022 Co\u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Desktop Support Technician",
+      "company": "Elite Workforce Inc",
+      "location": "Raleigh, Wake County",
+      "posted": "2026-12-21T16:33:51Z",
+      "url": "https://www.adzuna.com/land/ad/6016269694?se=aprqPbn98RGbGtG1DTeVbA&utm_medium=api&utm_source=9f1063e3&v=D9A170D2488BA9DC58BC9EA4423E2A698396BE2A",
+      "description": "Position: Desktop Support Technician Location: Raleigh, NC Client: State of North Carolina Duration: 12 Months Job Description: Seeking a customer-focused Desktop Support Technician to provide Tier 1/Tier 2 support to end users in a hybrid work environment. This role combines onsite and remote troubleshooting with hardware deployment, software support, and ticket management. Support Windows laptops, desktops, monitors, printers, and mobile devices. Image, configure, deploy, and track IT hardwar\u2026",
+      "source": "Adzuna (redirect link)"
+    },
     {
       "title": "QA Technician",
       "company": "Actalent",
@@ -16,7 +34,7 @@
       "company": "TEKsystems c/o Allegis Group",
       "location": "Powell, Knox County",
       "posted": "2026-12-21T10:20:34Z",
-      "url": "https://www.adzuna.com/land/ad/6015986143?se=JPHj_3798RGnXsKDd3zf8A&utm_medium=api&utm_source=9f1063e3&v=1D82595EB82DB9AA9CF572FC6F966E28E048E307",
+      "url": "https://www.adzuna.com/land/ad/6015986143?se=QHkePLn98RGnXsKDd3zf8A&utm_medium=api&utm_source=9f1063e3&v=1D82595EB82DB9AA9CF572FC6F966E28E048E307",
       "description": "Description Our client is looking to add a help desk technician to their team on a 6-month contract to hire basis. This tech will support healthcare end-users with the client's automated inventory management/charge capture systems as well as some general PC software issues. The system uses RFID technology to monitor inventory levels and track medical device/consumable usage for healthcare providers and integrates the data into providers' existing IT systems. The team gets about 400-500 tickets/\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -25,7 +43,7 @@
       "company": "TEKsystems c/o Allegis Group",
       "location": "Birmingham, Jefferson County",
       "posted": "2026-12-21T10:19:11Z",
-      "url": "https://www.adzuna.com/land/ad/6015982880?se=JG2NAn_98RGnXsKDd3zf8A&utm_medium=api&utm_source=9f1063e3&v=86DAF446E803E9C7788B35722F52A72F54BFED84",
+      "url": "https://www.adzuna.com/land/ad/6015982880?se=pADHPrn98RGwR-gctU1baw&utm_medium=api&utm_source=9f1063e3&v=86DAF446E803E9C7788B35722F52A72F54BFED84",
       "description": "One of our top clients is seeking a level 1 Workstation Technician to join their team on a long-term contract. This person will have the ability to troubleshoot PC hardware, Windows systems, as well as internal applications. The ability to help end users in person and to work efficiently will be needed for this role. This shift will have a 4am start time M-F. Additional details are listed below: Description We are seeking an IT Support Analyst to provide frontline technical support within a 24/\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -34,8 +52,17 @@
       "company": "Talent First Partners Inc",
       "location": "Golden, Jefferson County",
       "posted": "2026-12-21T10:16:15Z",
-      "url": "https://www.adzuna.com/land/ad/6015979982?se=GNRUA3_98RGwR-gctU1baw&utm_medium=api&utm_source=9f1063e3&v=F7A1BB345F5993EB3C004B536DB5627E51A2FDE1",
+      "url": "https://www.adzuna.com/land/ad/6015979982?se=tNuoP7n98RGyMagwGNGV9w&utm_medium=api&utm_source=9f1063e3&v=F7A1BB345F5993EB3C004B536DB5627E51A2FDE1",
       "description": "Job Title: Quality Assurance (QA) Technician Location: Golden, CO, USA Employment Type: Full-Time Experience: 2\u20134 Years Job Overview: We are seeking a detail-oriented Quality Assurance Technician to support quality systems and ensure compliance with commercial and high-integrity nuclear standards. This role will support engineering projects through documentation control, hands-on inspection, and testing procedures in an environment governed by ISO 9001 and ASME NQA-1 standards. Key Responsibili\u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Technical Business Analyst - Senior",
+      "company": "Guidehouse",
+      "location": "Rosslyn, Arlington County",
+      "posted": "2026-12-20T23:14:13Z",
+      "url": "https://www.adzuna.com/details/6015022853?utm_medium=api&utm_source=9f1063e3",
+      "description": "Job Family : Technology Consulting Travel Required : None Clearance Required : Ability to Obtain Public Trust What You Will Do: Support a federal Chief Information Officer (CIO) in enhancing office operations and project delivery across a wide range of initiatives and systems. Lead the development of strategic plans, roadmaps, and project plans that support complex technology integration efforts. Provide insights to clients to help establish project priorities, resources, and timelines, buildin\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -45,6 +72,24 @@
       "posted": "2026-12-20T23:14:12Z",
       "url": "https://www.adzuna.com/details/6015022815?utm_medium=api&utm_source=9f1063e3",
       "description": "Job Family : Strategy & Transformation Consulting Travel Required : Up to 10% Clearance Required : Ability to Obtain Public Trust What You Will Do : The Business Analyst will support the Department of Homeland Security (DHS). This role provides high\u2011visibility, mission\u2011critical support across six integrated task areas involving strategic alignment, analytics, automation, process improvement, executive secretariat support, and content development. The analyst will work closely with DHS senior le\u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Cleared Data Analyst",
+      "company": "Guidehouse",
+      "location": "Rosslyn, Arlington County",
+      "posted": "2026-12-20T23:14:04Z",
+      "url": "https://www.adzuna.com/details/6015022287?utm_medium=api&utm_source=9f1063e3",
+      "description": "Job Family : Data Science Consulting Travel Required : None Clearance Required : Active Secret What You Will Do : Our consultants on the Defense & Security AI & Data team help clients maximize the value of their data and automate business processes. This high performing team works with clients to implement the full spectrum of data analytics and data science, from data querying and wrangling to data engineering, to data visualization, dashboarding, and business intelligence (BI), to predictive \u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Business Analyst",
+      "company": "TEKsystems c/o Allegis Group",
+      "location": "Charlotte, Mecklenburg County",
+      "posted": "2026-12-19T22:10:28Z",
+      "url": "https://www.adzuna.com/land/ad/6011795951?se=kqlKQrn98RGWs6h56n4L7Q&utm_medium=api&utm_source=9f1063e3&v=5120544BB9CEE146BC16ADFD108EF1D825FA6975",
+      "description": "Our client is looking for local candidates in Charlotte, NC for a Agile Business Analyst with digital customer facing application experience. The ideal candidate MUST have digital customer facing application experience to be consider. Local candidates in the Charlotte market will only be considered. This is an immediate opening. C2C/ Corp to Corp will NOT be considered. Must be able to work w-2. TOP SKILLS 5 years of exp - need digital/customer facing project exp AGILE/USER STORIES/JIRA AEM A P\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -61,7 +106,7 @@
       "company": "Princeton Tool Inc",
       "location": "Mentor, Lake County",
       "posted": "2026-12-18T20:39:45Z",
-      "url": "https://www.adzuna.com/land/ad/6010450926?se=JG2NAn_98RGnXsKDd3zf8A&utm_medium=api&utm_source=9f1063e3&v=31C9FA04E758FFB7147A7FEF90983B4637AC0F55",
+      "url": "https://www.adzuna.com/land/ad/6010450926?se=pADHPrn98RGwR-gctU1baw&utm_medium=api&utm_source=9f1063e3&v=31C9FA04E758FFB7147A7FEF90983B4637AC0F55",
       "description": "Provide Level I technical support for site networks and respond to help desk requests to achieve high customer satisfaction. Support site-based IT projects within a manufacturing organization. Provide Level I technical support to site networks. Respond to help desk requests. Resolve user technical issues and support customer satisfaction. Assist with site-based IT projects. Provide technical support to employees at the manufacturing site. Help desk support IT troubleshooting Computer user suppo\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -70,26 +115,17 @@
       "company": "Kforce Technology Staffing",
       "location": "Saint Paul, Ramsey County",
       "posted": "2026-12-18T20:11:28Z",
-      "url": "https://www.adzuna.com/land/ad/6010373438?se=GofABX_98RG7LsmN9Mym0Q&utm_medium=api&utm_source=9f1063e3&v=455509151DA980F0B8732FCDAD131BD259B24C09",
+      "url": "https://www.adzuna.com/land/ad/6010373438?se=kqlKQrn98RGWs6h56n4L7Q&utm_medium=api&utm_source=9f1063e3&v=455509151DA980F0B8732FCDAD131BD259B24C09",
       "description": "RESPONSIBILITIES: Kforce's client in Saint Paul, MN is seeking a skilled Business Analyst to support product development initiatives within a financial services environment. This role will focus on gathering and documenting business requirements, developing user stories, managing Jira backlogs, and improving processes to support Agile delivery teams. The ideal candidate will have strong business analysis experience, excellent communication skills, and the ability to translate complex business n\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
-      "title": "Desktop Support Technician",
-      "company": "Elite Workforce Inc",
-      "location": "Raleigh, Wake County",
-      "posted": "2026-12-18T12:14:26Z",
-      "url": "https://www.adzuna.com/land/ad/6009985339?se=cCycAX_98RG7LsmN9Mym0Q&utm_medium=api&utm_source=9f1063e3&v=73F4BFEE7B96CCE1632E24C12466F58BAF7F1B26",
-      "description": "Position: Desktop Support Technician Location: Raleigh, NC Client: State of North Carolina Duration: 12 Months Job Description: Seeking a customer-focused Desktop Support Technician to provide Tier 1/Tier 2 support to end users in a hybrid work environment. This role combines onsite and remote troubleshooting with hardware deployment, software support, and ticket management. Support Windows laptops, desktops, monitors, printers, and mobile devices. Image, configure, deploy, and track IT hardwar\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Desktop Support Technician",
-      "company": "TEKsystems c/o Allegis Group",
-      "location": "Westgate, Monroe County",
-      "posted": "2026-12-18T10:09:25Z",
-      "url": "https://www.adzuna.com/land/ad/6009866826?se=cCycAX_98RG7LsmN9Mym0Q&utm_medium=api&utm_source=9f1063e3&v=21ACB86CE1A555955262543180278488FE3F81C9",
-      "description": "Job Description We are seeking an experienced Desktop Support Technician to provide hands-on IT support across multiple locations in a fast-paced enterprise environment. The ideal candidate will have strong experience supporting Windows operating systems, troubleshooting hardware and software issues, deploying workstations, and delivering exceptional customer service. This position requires a self-motivated individual who can work independently, travel between assigned locations, and provide pr\u2026",
+      "title": "Business Analyst",
+      "company": "Kforce Technology Staffing",
+      "location": "Juno Beach, Palm Beach County",
+      "posted": "2026-12-18T14:06:49Z",
+      "url": "https://www.adzuna.com/land/ad/6010060291?se=kqlKQrn98RGWs6h56n4L7Q&utm_medium=api&utm_source=9f1063e3&v=F351BF56346F85926C9CB09BD44C6559FE53693D",
+      "description": "RESPONSIBILITIES: Kforce has a client that is seeking a Business Analyst in Juno Beach, FL. Key Responsibilities: * Business Analyst will manage and support the full lifecycle of the SAP Fieldglass Contingent Worker Module * Configure and maintain workflows, including requisition creation, candidate submissions, onboarding, time and expense management, and expense reconciliation * Configure, maintain, and troubleshoot MSP fee structures within SAP Fieldglass * Identify opportunities to optimize\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -97,7 +133,7 @@
       "company": "TEKsystems c/o Allegis Group",
       "location": "Chelmsford, Middlesex County",
       "posted": "2026-12-17T22:07:21Z",
-      "url": "https://www.adzuna.com/land/ad/6009070800?se=cCycAX_98RG7LsmN9Mym0Q&utm_medium=api&utm_source=9f1063e3&v=804792D81653C17935C427DFF60CD7740A929327",
+      "url": "https://www.adzuna.com/land/ad/6009070800?se=aprqPbn98RGbGtG1DTeVbA&utm_medium=api&utm_source=9f1063e3&v=804792D81653C17935C427DFF60CD7740A929327",
       "description": "Position Summary In this role, you will be responsible for executing our workstation deployment strategy, managing physical desk setups, and ensuring our branch and corporate staff have the technology they need to serve our members securely and efficiently. You will work hands-on with device imaging, troubleshoot peripherals, and travel to local branch locations to handle installations, refreshes, and hands-on technical support. You will also collaborate closely with senior engineers to test an\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -106,17 +142,8 @@
       "company": "TEKsystems c/o Allegis Group",
       "location": "Greene, Chenango County",
       "posted": "2026-12-17T22:05:25Z",
-      "url": "https://www.adzuna.com/land/ad/6009069392?se=cCycAX_98RG7LsmN9Mym0Q&utm_medium=api&utm_source=9f1063e3&v=2991E4BC58EB7D6F6D3B66BA24083E030953B126",
+      "url": "https://www.adzuna.com/land/ad/6009069392?se=aprqPbn98RGbGtG1DTeVbA&utm_medium=api&utm_source=9f1063e3&v=2991E4BC58EB7D6F6D3B66BA24083E030953B126",
       "description": "Description Position Overview IT Support Technician I/II on-site in Greene, NY : Our client is seeking a Level 1/2 IT Support Technician to join its Enterprise IT team supporting a corporate/manufacturing facility. This is a long-term opportunity that offers full-time hours and benefits, including PTO once hired on after contract duration. The technician will serve as a primary point of contact for end-user support, providing both deskside and remote technical assistance for approximately 400 u\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Desktop Support Technician",
-      "company": "TEKsystems c/o Allegis Group",
-      "location": "Saint Francis, Milwaukee County",
-      "posted": "2026-12-17T22:05:23Z",
-      "url": "https://www.adzuna.com/land/ad/6009069386?se=cCycAX_98RG7LsmN9Mym0Q&utm_medium=api&utm_source=9f1063e3&v=0E206A67458630ED5ABE15C73BDF00FEF860A683",
-      "description": "Job Description We are seeking an experienced Desktop Support Technician to provide hands-on IT support in a manufacturing and industrial environment. The ideal candidate will have 56 years of technical support experience, with a strong background in troubleshooting hardware, software, Windows operating systems, network connectivity, and production-critical equipment. This position requires a self-motivated individual who can work independently on-site, support both corporate and manufacturing \u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -124,8 +151,17 @@
       "company": "TEKsystems c/o Allegis Group",
       "location": "Cheektowaga, Erie County",
       "posted": "2026-12-17T22:03:06Z",
-      "url": "https://www.adzuna.com/land/ad/6009068277?se=cCycAX_98RG7LsmN9Mym0Q&utm_medium=api&utm_source=9f1063e3&v=9BA4BB3C0837AFD6F7DC013E146819CF805C46A9",
+      "url": "https://www.adzuna.com/land/ad/6009068277?se=aprqPbn98RGbGtG1DTeVbA&utm_medium=api&utm_source=9f1063e3&v=9BA4BB3C0837AFD6F7DC013E146819CF805C46A9",
       "description": "Job Description We are seeking an experienced Desktop Support Technician to provide hands-on technical support in a Windows-based enterprise environment. The ideal candidate will have 35 years of IT support experience, with a strong background in troubleshooting hardware, software, Microsoft 365 applications, Active Directory, and end-user computing issues. This position requires a customer-focused individual with strong technical troubleshooting skills, excellent communication abilities, and e\u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Desktop Support Technician",
+      "company": "E-Solutions, Inc.",
+      "location": "Progress, Washington County",
+      "posted": "2026-12-17T14:06:27Z",
+      "url": "https://www.adzuna.com/land/ad/6008697776?se=aprqPbn98RGbGtG1DTeVbA&utm_medium=api&utm_source=9f1063e3&v=38F1B3E96A3C09217516E6EE205FF38DFE561F09",
+      "description": "Position: Desktop Support Technician Type/Duration: Full time//Permanent Location: Hillsboro, OR (5 Days onsite in a week) Job Description & Skill Requirement: Perform system bring-up and ramp-up activities for new hardware platforms and test environments. \u00b7 Install and configure components, peripherals, storage devices, and related hardware. \u00b7 Execute system ramp-down and decommissioning activities. \u00b7 Configure and maintain network connectivity and system access. \u00b7 Install, configure, and main\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -133,7 +169,7 @@
       "company": "TreeHouse Foods, Inc.",
       "location": "Ogden, Weber County",
       "posted": "2026-12-17T08:25:59Z",
-      "url": "https://www.adzuna.com/land/ad/6008344961?se=GNRUA3_98RGwR-gctU1baw&utm_medium=api&utm_source=9f1063e3&v=0D194478B9206C67E37E7B59D9643C07B0FEA2CC",
+      "url": "https://www.adzuna.com/land/ad/6008344961?se=tNuoP7n98RGyMagwGNGV9w&utm_medium=api&utm_source=9f1063e3&v=0D194478B9206C67E37E7B59D9643C07B0FEA2CC",
       "description": "USA-UT Ogden Full time R31565 Employee Type: Full time Location: UT Ogden Job Type: Quality Assurance Job Posting Title: QA Technician I About Us: TreeHouse Foods is a leading manufacturer of private label packaged foods and beverages, operating a network of over 20 production facilities and several corporate offices across the United States and Canada. At TreeHouse Foods, our commitment to excellence extends beyond our products and revolves around our people. We are investing in talent and cre\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -142,17 +178,8 @@
       "company": "Northwell Health",
       "location": "Lake Success, Nassau County",
       "posted": "2026-12-17T08:20:44Z",
-      "url": "https://www.adzuna.com/land/ad/6008308430?se=GNRUA3_98RGwR-gctU1baw&utm_medium=api&utm_source=9f1063e3&v=B338FD84E25E7345DAB58155154725D38CB19706",
+      "url": "https://www.adzuna.com/land/ad/6008308430?se=tNuoP7n98RGyMagwGNGV9w&utm_medium=api&utm_source=9f1063e3&v=B338FD84E25E7345DAB58155154725D38CB19706",
       "description": "Req Number 205573 Job Description Assists in technical imaging services. Provides technical support to meet goals of Service Line including staff training/education to maximize resources and equipment utilization across multiple ambulatory sites. Functions as a technologist, responds to emergency calls, ensures maintenance of equipment and supplies for department and ensures accreditation of labs are maintained Job Responsibility 1.Performs ionization chamber QA measurements 2.Performs radiogra\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Desktop Support Technician",
-      "company": "TEKsystems c/o Allegis Group",
-      "location": "Tuscaloosa, Tuscaloosa County",
-      "posted": "2026-12-16T22:01:58Z",
-      "url": "https://www.adzuna.com/land/ad/6007544210?se=cCycAX_98RG7LsmN9Mym0Q&utm_medium=api&utm_source=9f1063e3&v=853F8E7B74F206980AD457DA87B757D1C06BD87D",
-      "description": "Job Description We are seeking experienced Desktop Support Technicians to provide hands-on IT support within a large manufacturing environment. This position will be responsible for installing, configuring, maintaining, and troubleshooting end-user hardware, software, and network infrastructure. The ideal candidate will have strong experience supporting Windows 11, Microsoft Office 365, desktop hardware, and peripheral devices. Experience troubleshooting network connectivity, routers, switches,\u2026",
       "source": "Adzuna (redirect link)"
     }
   ]
