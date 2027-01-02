@@ -1,13 +1,40 @@
 {
-  "last_updated": "2027-01-02T03:02:46.337529+00:00",
+  "last_updated": "2027-01-02T17:49:12.270528+00:00",
   "freshness_window_days": 5,
   "jobs": [
+    {
+      "title": "Debug Test Technician",
+      "company": "IMS People",
+      "location": "Huntsville, Madison County",
+      "posted": "2027-01-02T12:27:27Z",
+      "url": "https://www.adzuna.com/land/ad/6029738698?se=pKY-z9QG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=9f1063e3&v=828F0CB3F8794D087F64BA2E0DEDA8A1D14BA8EE",
+      "description": "Job Description Job Description Job Title: Debug Test Technician Location: Huntsville, AL Duration: Temp to Hire JOB PURPOSE: To D-bug complex electronic assemblies to component level using various equipment including but not limited to o'scopes, meters, computer controlled test equipment. Test complex boards and assemblies using test processes and procedures. NATURE OF DUTIES: Must be able to read and interpret electronic schematics and assembly drawings. Must be able to work closely with engi\u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Strategic Business Analyst, Commercial Applications",
+      "company": "Plains",
+      "location": "Crestwood, Houston",
+      "posted": "2027-01-01T13:48:28Z",
+      "url": "https://www.adzuna.com/land/ad/6028553844?se=xrfw0NQG8hG6EuGm3s_Kqw&utm_medium=api&utm_source=9f1063e3&v=619BEFA04A39F2C663897438C4079EB33AE4E7C1",
+      "description": "Plains seeks a Strategic Business Analyst with commercial midstream experience to connect business stakeholders with IT teams supporting commercial applications. The role translates business needs into technology requirements, analyzes processes and data flows, evaluates solution options, and supports delivery from discovery through implementation. Conduct business analysis from discovery through implementation and delivery. Translate business objectives into requirements, process designs, busi\u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Autocad  Solidworks Draftsman  Technical Support Specialist",
+      "company": "SAI Hydraulics, Inc.",
+      "location": "Marcus Hook, Delaware County",
+      "posted": "2027-01-01T12:25:49Z",
+      "url": "https://www.adzuna.com/land/ad/6028485098?se=hIHhy9QG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=9f1063e3&v=C69598229DC553EE6315DF31324D04E0710F10A1",
+      "description": "Job Description Job Description We are a manufacturer of Hydraulic Motors and Planetary Speed Reducers looking for an Draftsman and Mechanical Tech Support to join our team. Candidate must have experience in applying these components and have a general knowledge of hydraulic motors, planetary speed reducers, hydraulic schematics, AutoCad, and 3D Solidworks. Responsibilities: Working with other Engineers in new and existing applications Assisting Customers with specific applications Assisting Sa\u2026",
+      "source": "Adzuna (redirect link)"
+    },
     {
       "title": "Manufacturing Business Analyst",
       "company": "Green Bay Packaging",
       "location": "Appleton, Outagamie County",
       "posted": "2027-01-01T09:08:15Z",
-      "url": "https://www.adzuna.com/land/ad/6028146581?se=CJxi-1gG8hGRwYy9P8B0Ug&utm_medium=api&utm_source=9f1063e3&v=B8C68553E6ACD1156D85E3C367F293C6C984EA7C",
+      "url": "https://www.adzuna.com/land/ad/6028146581?se=xrfw0NQG8hG6EuGm3s_Kqw&utm_medium=api&utm_source=9f1063e3&v=B8C68553E6ACD1156D85E3C367F293C6C984EA7C",
       "description": "Support profitable growth at Green Bay Packaging\u2019s Folding Carton Division by preparing customer quotations, analyzing manufacturing costs and business performance, and recommending improvements. Partner with Sales, Customer Service, Production, Purchasing, and other teams to optimize processes, support pricing decisions, and improve operational and financial results. Prepare cost estimates, quotations, and customer bids, documenting assumptions and pricing rationale. Evaluate job specification\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -16,8 +43,26 @@
       "company": "Green Bay Packaging",
       "location": "De Pere, Brown County",
       "posted": "2027-01-01T08:54:50Z",
-      "url": "https://www.adzuna.com/land/ad/6028130520?se=CJxi-1gG8hGRwYy9P8B0Ug&utm_medium=api&utm_source=9f1063e3&v=6509D617FEC24C5E7398F40D300D9A36B4058570",
+      "url": "https://www.adzuna.com/land/ad/6028130520?se=xrfw0NQG8hG6EuGm3s_Kqw&utm_medium=api&utm_source=9f1063e3&v=6509D617FEC24C5E7398F40D300D9A36B4058570",
       "description": "Support profitable growth at Green Bay Packaging\u2019s Folding Carton Division by preparing customer quotations, analyzing manufacturing costs and business performance, and recommending improvements. Partner with Sales, Customer Service, Production, Purchasing, and other teams to optimize processes, support pricing decisions, and improve operational and financial results. Prepare cost estimates, quotations, and customer bids, documenting assumptions and pricing rationale. Evaluate job specification\u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Onsite IT Support Specialist",
+      "company": "American National Red Cross",
+      "location": "Fort Wayne, Allen County",
+      "posted": "2027-01-01T08:41:48Z",
+      "url": "https://www.adzuna.com/land/ad/6028099151?se=kDuSzdQG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=9f1063e3&v=129E94E75B5B70EF80E047700A4AF7EBA2EFCF31",
+      "description": "Provide onsite IT support at the American Red Cross office in Fort Wayne, installing, troubleshooting, and repairing software and equipment. Resolve routine to moderately complex network and application issues, escalate complex problems, document maintenance and incidents, and recommend improvements. The role includes supporting IT volunteers and traveling locally or regionally up to 10%\u201315% of the time. Install, troubleshoot, and repair software and IT equipment. Diagnose and resolve routine t\u2026",
+      "source": "Adzuna (redirect link)"
+    },
+    {
+      "title": "Onsite Technical Support Specialist",
+      "company": "American National Red Cross",
+      "location": "Fort Wayne, Allen County",
+      "posted": "2027-01-01T08:11:10Z",
+      "url": "https://www.adzuna.com/land/ad/6027986504?se=hIHhy9QG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=9f1063e3&v=FC14FA128A84809A1EDC0FF568C1AF74D6100FDB",
+      "description": "Install, troubleshoot, and repair software and equipment for Red Cross users in Fort Wayne. Resolve routine to moderately complex network and application issues, provide escalated support, document maintenance and incidents, and recommend improvements. The role is office-based, includes occasional regional travel, and supports IT end-user services volunteers. Install, troubleshoot, and repair software and equipment. Resolve routine to moderately complex network and application problems for inte\u2026",
       "source": "Adzuna (redirect link)"
     },
     {
@@ -25,7 +70,7 @@
       "company": "Total Loan Services LLC",
       "location": "Kettering, Montgomery County",
       "posted": "2027-01-01T07:55:06Z",
-      "url": "https://www.adzuna.com/land/ad/6027964115?se=CJxi-1gG8hGRwYy9P8B0Ug&utm_medium=api&utm_source=9f1063e3&v=54EDAE621B0E166B6B58DB455203601332ABFF6F",
+      "url": "https://www.adzuna.com/land/ad/6027964115?se=xrfw0NQG8hG6EuGm3s_Kqw&utm_medium=api&utm_source=9f1063e3&v=54EDAE621B0E166B6B58DB455203601332ABFF6F",
       "description": "Coordinate cross-functional business initiatives and reporting across Operations, Accounting, IT, Data, and Compliance. Gather and document requirements, improve workflows and controls, support system enhancements and reporting solutions, and assist with user acceptance testing. This onsite role works with internal stakeholders and banking partners to advance operational efficiency. Coordinate business initiatives, reporting requests, compliance activities, and projects across departments. Gath\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -43,7 +88,7 @@
       "company": "Cynet Systems",
       "location": "Richmond, Richmond County",
       "posted": "2026-12-29T17:34:49Z",
-      "url": "https://www.adzuna.com/land/ad/6024806000?se=Ih--81gG8hGNgcpXESgjaQ&utm_medium=api&utm_source=9f1063e3&v=FF0C135716F4539CC03B5A8C9A2DD1F7165BC492",
+      "url": "https://www.adzuna.com/land/ad/6024806000?se=zJK-zNQG8hGRdehcR2n-aA&utm_medium=api&utm_source=9f1063e3&v=FF0C135716F4539CC03B5A8C9A2DD1F7165BC492",
       "description": "We are looking for Desktop Support Technician for our client in Richmond, VA Job Title: Desktop Support Technician Job Location: Richmond, VA Job Type: Contract Pay Range: $25hr - $30hr Job Overview: Our client is seeking a skilled Desktop Support Technician to support headquarters and remote sites managing approximately 200 IT devices, including desktops, laptops, printers, and mobile phones. The candidate will assist IT management with the integration, management, and support of the Informati\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -61,7 +106,7 @@
       "company": "Irvine Technology Corporation ",
       "location": "East Irvine, Orange County",
       "posted": "2026-12-29T13:31:52Z",
-      "url": "https://www.adzuna.com/land/ad/6024721097?se=LiJi9VgG8hGV8uDZbFba6A&utm_medium=api&utm_source=9f1063e3&v=9FFCFF5224F67A2F8BA50590CF77C6FE0144791D",
+      "url": "https://www.adzuna.com/land/ad/6024721097?se=kDuSzdQG8hGlXL1jTNF9Tg&utm_medium=api&utm_source=9f1063e3&v=9FFCFF5224F67A2F8BA50590CF77C6FE0144791D",
       "description": "IT Support Specialist Our client is building out its IT team, and dependable daily support is where it starts. As the IT Support Specialist, you'll be the first person employees turn to when they need technology help. You'll own a manageable ticket queue, work side by side with a small IT team, and support everyone from new hires to executives. New technology leadership is moving the team into defined roles and documenting how support gets done, so your ideas and your knowledge base articles wi\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -70,7 +115,7 @@
       "company": "PerigonSoft, LLC",
       "location": "Maryland, Anne Arundel County",
       "posted": "2026-12-29T11:28:25Z",
-      "url": "https://www.adzuna.com/land/ad/6024584106?se=Ih--81gG8hGNgcpXESgjaQ&utm_medium=api&utm_source=9f1063e3&v=C3BAC3358F78BD69B0609C2E688B8D5F4F2041DD",
+      "url": "https://www.adzuna.com/land/ad/6024584106?se=zJK-zNQG8hGRdehcR2n-aA&utm_medium=api&utm_source=9f1063e3&v=C3BAC3358F78BD69B0609C2E688B8D5F4F2041DD",
       "description": "Senior Desktop Support Technician Travel: Travel between facilities may be required for the Desktop Support position. Position Overview: We are seeking experienced Senior Desktop Support Technicians to support a large, multi-site enterprise environment. The ideal candidates will provide Tier 1, Tier 2, and limited Tier 3 technical support, manage issues from initial diagnosis through resolution, and collaborate with technical teams to minimize downtime and improve the end-user experience. Key R\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -79,7 +124,7 @@
       "company": "TEKsystems c/o Allegis Group",
       "location": "Times Square, King County",
       "posted": "2026-12-28T21:39:55Z",
-      "url": "https://www.adzuna.com/land/ad/6024090215?se=Ih--81gG8hGNgcpXESgjaQ&utm_medium=api&utm_source=9f1063e3&v=2191F0BE2C496CCB2BC18CA609DAE04AFCBDDD1C",
+      "url": "https://www.adzuna.com/land/ad/6024090215?se=zJK-zNQG8hGRdehcR2n-aA&utm_medium=api&utm_source=9f1063e3&v=2191F0BE2C496CCB2BC18CA609DAE04AFCBDDD1C",
       "description": "Job Description We are seeking an experienced Desktop Support Technician to provide high-level technical support in a fast-paced, professional services environment. This individual will be responsible for delivering onsite and remote IT support to attorneys, staff, and visitors, ensuring seamless operation of end-user technology, business applications, mobile devices, and audiovisual (AV) systems. The ideal candidate will have strong troubleshooting experience across Windows and Mac environment\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -88,7 +133,7 @@
       "company": "Ledgent Technology",
       "location": "Bloomington, Hennepin County",
       "posted": "2026-12-28T21:39:23Z",
-      "url": "https://www.adzuna.com/land/ad/6024090004?se=OtV_8FgG8hGV8uDZbFba6A&utm_medium=api&utm_source=9f1063e3&v=34493D0568EA41D2689130B48654649B7787B1A7",
+      "url": "https://www.adzuna.com/land/ad/6024090004?se=XEMMy9QG8hGRdehcR2n-aA&utm_medium=api&utm_source=9f1063e3&v=34493D0568EA41D2689130B48654649B7787B1A7",
       "description": "Temporary Helpdesk Technician (3 Month Contract) Location: Onsite (M-F, 8:00-4:00 PM) Start: Early February 2027 Pay Rate: $21-24/hour Context: This role supports a highly customer focused, onsite IT team while a team member is on leave. The team culture is friendly, patient, and service oriented, with frequent interaction with non technical users. You will join a small team providing hands on hardware, imaging, and helpdesk support. Key Requirements Core Skills Fast learner with the ability to\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -97,7 +142,7 @@
       "company": "TEKsystems c/o Allegis Group",
       "location": "Lawrence, Essex County",
       "posted": "2026-12-28T21:35:42Z",
-      "url": "https://www.adzuna.com/land/ad/6024083521?se=Ih--81gG8hGNgcpXESgjaQ&utm_medium=api&utm_source=9f1063e3&v=9C114D3F8BDC9118BB2DC7C08DC9B88F8E878D98",
+      "url": "https://www.adzuna.com/land/ad/6024083521?se=zJK-zNQG8hGRdehcR2n-aA&utm_medium=api&utm_source=9f1063e3&v=9C114D3F8BDC9118BB2DC7C08DC9B88F8E878D98",
       "description": "Job Description We are seeking a Desktop Support Technician with a strong focus on mobile device support, administration, and hardware deployment to join a fast-paced IT support team. This individual will be responsible for configuring, deploying, troubleshooting, and maintaining mobile devices and retail technology across multiple locations. The ideal candidate will have hands-on experience supporting iOS and Android devices, including iPhones, iPads, and Zebra handheld devices, along with a s\u2026",
       "source": "Adzuna (redirect link)"
     },
@@ -106,17 +151,8 @@
       "company": "TEKsystems c/o Allegis Group",
       "location": "South Boston, Suffolk County",
       "posted": "2026-12-28T21:31:37Z",
-      "url": "https://www.adzuna.com/land/ad/6024082039?se=Ih--81gG8hGNgcpXESgjaQ&utm_medium=api&utm_source=9f1063e3&v=243972E749A1580733CD781A8E839C174F4B0CEA",
+      "url": "https://www.adzuna.com/land/ad/6024082039?se=zJK-zNQG8hGRdehcR2n-aA&utm_medium=api&utm_source=9f1063e3&v=243972E749A1580733CD781A8E839C174F4B0CEA",
       "description": "Job Description We are seeking a Desktop Support Technician to provide Tier 1 and Tier 2 technical support in a fast-paced, professional IT environment. This individual will be responsible for troubleshooting and resolving hardware, software, network connectivity, and end-user technology issues across the organization. The ideal candidate will have hands-on experience supporting Windows operating systems, Microsoft 365 applications, desktops, laptops, mobile devices, printers, and conference ro\u2026",
-      "source": "Adzuna (redirect link)"
-    },
-    {
-      "title": "Technical Support Specialist",
-      "company": "Mitchell Martin, Inc.",
-      "location": "Lucas, Collin County",
-      "posted": "2026-12-28T13:31:52Z",
-      "url": "https://www.adzuna.com/land/ad/6023763372?se=-Mk58lgG8hGRdehcR2n-aA&utm_medium=api&utm_source=9f1063e3&v=7E584397F65723700CFEFCA396972CA184B3C0E0",
-      "description": "Technical Support Specialist - Allen, TX - Contract - $24-34 per HR Description Join an onsite technical support team serving mission-critical customers in the Central U.S. This contract role provides remote and phone-based support for networked communications systems, collaborating with technical teams to restore service and improve customer outcomes. Support customers in a fast-paced, mission-critical environment. Provide technical and administrative support for daily operations. Complete app\u2026",
       "source": "Adzuna (redirect link)"
     }
   ]
